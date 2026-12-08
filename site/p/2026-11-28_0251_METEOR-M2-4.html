@@ -1,0 +1,41 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>METEOR-M2 4 2026-11-28_0251_METEOR-M2-4 — สถานีรับภาพดาวเทียม METEOR</title><link rel="stylesheet" href="../style.css"></head><body><header><a href="../index.html">← ทุกรอบ</a><h1>METEOR-M2 4</h1><div class="muted">2026-11-28_0251_METEOR-M2-4</div></header><main><table><tr><td>ดาวเทียม</td><td>METEOR-M2 4</td></tr><tr><td>เริ่ม</td><td>28/11/2026 02:51</td></tr><tr><td>สิ้นสุด</td><td>28/11/2026 03:01</td></tr><tr><td>มุมเงยสูงสุด</td><td>57.6885°</td></tr><tr><td>ความถี่</td><td>137.9 MHz</td></tr><tr><td>ผล</td><td>ไม่สำเร็จ</td></tr><tr><td>ไปป์ไลน์</td><td>-</td></tr><tr><td>สัญญาณเหนือ noise</td><td>1.6340 dB</td></tr></table><h2>ดาวน์โหลด</h2><div><a class="btn" href="../files/2026-11-28_0251_METEOR-M2-4/decoded_meteor_m2-x_lrpt/meteor_m2-x_lrpt.cadu" download>⬇ meteor_m2-x_lrpt.cadu</a><a class="btn" href="../files/2026-11-28_0251_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k/meteor_m2-x_lrpt_80k.cadu" download>⬇ meteor_m2-x_lrpt_80k.cadu</a><a class="btn" href="../files/2026-11-28_0251_METEOR-M2-4/summary.json">summary.json</a><a class="btn" href="../files/2026-11-28_0251_METEOR-M2-4/satdump.log">satdump.log</a></div><h2>ภาพ (0)</h2><p class=muted>ไม่มีภาพ</p><h2>Waterfall</h2><a href="../files/2026-11-28_0251_METEOR-M2-4/waterfall.png"><img class="wf" loading="lazy" src="../thumbs/2026-11-28_0251_METEOR-M2-4/waterfall.png.jpg" alt="waterfall"></a><h2>ผลวิเคราะห์</h2><pre>==== ผลวิเคราะห์รอบ 2026-11-28_0251_METEOR-M2-4 ====
+ดาวเทียม: METEOR-M2 4   ความถี่: 137.9000 MHz   มุมเงยสูงสุด: 57.6885°
+ผลรอบนี้: ❌ ไม่สำเร็จ
+ความยาวรอบ (ตามการคำนวณ): 10.4730 นาที
+
+[1] การบันทึก IQ
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 673
+  ! [19:50:44 - 27/11/2026] (E) Error updating TLE for 29499. Ignoring!
+  ! [19:50:46 - 27/11/2026] (E) Error updating TLE for 35865. Ignoring!
+  ไฟล์: baseband.cs8 1372.8297 MB = บันทึกได้ 11.1721 นาที
+
+[2] สัญญาณในไฟล์ IQ
+  RMS 10.8321   อิ่มตัว (clipping) 0.0004%
+  แถบ LRPT ตรงกลาง (±60 kHz): สูงกว่า noise สูงสุด 1.5642 dB ที่นาทีที่ 5.3667 (มุมเงยขณะนั้น 57.4268°)
+  สัญญาณกว้างที่แรงที่สุดในทั้งย่าน: 8.1093 dB ที่ 137.6009 MHz (เยื้องจากกลาง -299.1250 kHz)
+  ℹ️ พบสัญญาณอื่นที่ 137.6009 MHz (ห่าง -299.1250 kHz) — ไกลเกินกว่าจะเป็น METEOR ที่ความถี่คลาด น่าจะเป็นดาวเทียมดวงอื่นหรือสัญญาณรบกวน ไม่ได้ใช้ตัดสินผล
+  ที่ความถี่ที่ตั้ง (±25 kHz): สูงกว่า noise สูงสุด 1.6340 dB ที่นาทีที่ 5.3667 (มุมเงยขณะนั้น 57.4268°)
+  ภาพ waterfall: /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/waterfall.png
+
+[3] การถอดรหัส (SatDump)
+  meteor_m2-x_lrpt: Peak SNR 0.0000 dB  Viterbi sync 0.0000%  Deframer sync 0.0000%  BER ต่ำสุด 0.4114
+  meteor_m2-x_lrpt_80k: Peak SNR 0.0000 dB  Viterbi sync 0.0000%  Deframer sync 0.0000%  BER ต่ำสุด 0.4358
+
+[4] ไฟล์ผลลัพธ์
+  decoded_meteor_m2-x_lrpt/meteor_m2-x_lrpt.cadu: 0.0000 MB
+  decoded_meteor_m2-x_lrpt_80k/meteor_m2-x_lrpt_80k.cadu: 0.0000 MB
+  ภาพทั้งหมด 0 ไฟล์ (ผ่านเกณฑ์ 0, เล็กกว่าเกณฑ์ 50000 ไบต์ 0)
+
+==== สรุปสาเหตุ ====
+⚠️ สัญญาณอ่อน (สูงกว่า noise เพียง 1.6340 dB) — ถอดรหัสได้ยาก
+❌ มีสัญญาณแต่ Viterbi ไม่ sync เลย — โหมด/ความถี่ไม่ตรง หรือ SNR ไม่พอ
+
+==== สิ่งที่ควรทำต่อ ====
+1. เลือกรับเฉพาะรอบมุมเงยสูง (เพิ่ม min_max_elevation เป็น 35–40)
+2. ปรับตำแหน่ง/ทิศเสา, ลดความยาวสาย, เพิ่ม LNA
+3. ดูว่าดาวเทียมใช้โหมด 72k หรือ 80k ช่วงนี้ (เว็บติดตามสถานะ Meteor) แล้วตั้ง pipeline ให้ตรง
+4. ลองถอดซ้ำด้วยคำสั่ง meteor_rx.py decode กับไฟล์ IQ นี้หลังแก้ค่า
+
+ถอดรหัสไฟล์นี้ซ้ำหลังแก้ค่า:
+  ./venv/bin/python meteor_rx.py decode /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/baseband.cs8 --sat &quot;METEOR-M2 4&quot;
+</pre></main></body></html>

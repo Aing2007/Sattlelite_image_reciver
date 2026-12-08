@@ -1,0 +1,16 @@
+[Unit]
+Description=METEOR-M LRPT auto receiver (SatDump + RTL-SDR + LINE notify)
+After=network-online.target time-sync.target
+Wants=network-online.target time-sync.target
+
+[Service]
+Type=simple
+User=__USER__
+WorkingDirectory=__APP_DIR__
+ExecStart=__APP_DIR__/venv/bin/python __APP_DIR__/meteor_rx.py run
+Restart=on-failure
+RestartSec=30
+TimeoutStopSec=60
+
+[Install]
+WantedBy=multi-user.target

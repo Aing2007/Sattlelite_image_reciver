@@ -1,0 +1,79 @@
+# =====================================================================
+#  METEOR-M LRPT Auto Receiver — ไฟล์ตั้งค่า
+#  แก้เฉพาะค่าในไฟล์นี้ แล้วสั่ง:  sudo systemctl restart meteor-rx
+# =====================================================================
+
+# ---------- ตำแหน่งสถานีรับ (ต้องแก้เป็นพิกัดของคุณ) ----------
+station:
+  latitude: 12.710674184633508      # องศาเหนือ  (ตัวอย่าง: กรุงเทพฯ)
+  longitude: 101.21179742961452   # องศาตะวันออก
+  altitude_m: 10           # ความสูงจากระดับน้ำทะเล (เมตร)
+# ---------- เงื่อนไขการเลือกรอบ ----------
+passes:
+  record_from_elevation: 10   # เริ่มบันทึกเมื่อดาวเทียมสูงกว่ากี่องศา
+  min_max_elevation: 25       # รับเฉพาะรอบที่มุมเงยสูงสุด >= ค่านี้
+  lookahead_hours: 24         # คำนวณรอบล่วงหน้ากี่ชั่วโมง
+  prestart_seconds: 30        # เริ่ม SDR ก่อนถึงมุม record_from_elevation กี่วินาที
+  postpad_seconds: 15         # บันทึกต่อหลังดาวเทียมต่ำกว่ามุมดังกล่าวกี่วินาที
+  min_gap_seconds: 60         # ระยะห่างขั้นต่ำระหว่างรอบ (SDR มีตัวเดียว)
+
+# ---------- ดาวเทียม ----------
+# ถ้าดาวเทียมเปลี่ยนความถี่ (137.9 <-> 137.1 MHz) ให้แก้ frequency_hz
+satellites:
+  - name: "METEOR-M2 3"
+    norad_id: 57166
+    enabled: true
+    frequency_hz: 137900000
+    pipeline: meteor_m2-x_lrpt
+    fallback_pipelines: [meteor_m2-x_lrpt_80k]
+  - name: "METEOR-M2 4"
+    norad_id: 59051
+    enabled: true
+    frequency_hz: 137900000
+    pipeline: meteor_m2-x_lrpt
+    fallback_pipelines: [meteor_m2-x_lrpt_80k]
+
+# ---------- SDR (RTL-SDR) ----------
+sdr:
+  source: rtlsdr
+  samplerate: 1024000         # 1.024 Msps
+  gain: 49.6
+  bias_tee: false             # true เมื่อมี LNA ที่ต้องรับไฟผ่านสายนำสัญญาณ
+  baseband_format: s8         # รูปแบบไฟล์ IQ ของ SatDump 1.x
+  extra_record_args: []       # อาร์กิวเมนต์เพิ่มให้ "satdump record" เช่น ["--ppm_correction", "1"]
+  extra_decode_args: []       # อาร์กิวเมนต์เพิ่มให้การถอดรหัส
+
+# ---------- SatDump ----------
+satdump:
+  binary: satdump
+  decode_timeout_seconds: 1800
+  min_image_bytes: 50000      # ภาพเล็กกว่านี้ถือว่าไม่สำเร็จ (กันภาพว่าง)
+
+# ---------- การจัดเก็บ ----------
+storage:
+  passes_dir: passes                 # โฟลเดอร์ผลลัพธ์ (อ้างอิงจากโฟลเดอร์โปรแกรม)
+  keep_baseband_on_success: false    # ลบไฟล์ IQ ทันทีเมื่อถอดรหัสสำเร็จ
+  keep_failed_baseband_days: 3       # เก็บไฟล์ IQ ของรอบที่ล้มเหลวไว้กี่วัน
+  keep_passes_days: 30               # ลบโฟลเดอร์รอบที่เก่ากว่านี้ (0 = ไม่ลบ)
+  min_free_gb: 3                     # ถ้าพื้นที่เหลือน้อยกว่านี้จะข้ามการรับ
+
+# ---------- TLE ----------
+tle:
+  url: "https://celestrak.org/NORAD/elements/gp.php?CATNR={catnr}&FORMAT=tle"
+  max_age_hours: 12
+
+# ---------- LINE Official Account (Messaging API) ----------
+line:
+  enabled: true
+  channel_access_token: "zHnb2CkPzs1AWdqYMJA2qUkpKFXig9XI5d7OE9CDRbCXWiJ+uzEMLJJ39MiaMEYnDYtKO/P4Mh/uAak0e842zMSp2Jby2azCkpPgl+P4SUEwAdESfi1yX/xJgDK2UKTgmrKhNaJfSSifYGJoXN6S3gdB04t89/1O/w1cDnyilFU="
+  mode: push                  # push = ส่งหาคนเดียว/กลุ่ม, broadcast = ส่งหาเพื่อนทุกคนของ OA
+  to: "U15bd2bdc00cec3a099c10b2dd0e4d13b"      # ใช้เมื่อ mode: push (ขึ้นต้นด้วย U...)
+  notify_on_failure: true   # true = แจ้งเตือนเมื่อรับไม่สำเร็จด้วย
+  upcoming:
+    window_hours: 1
+  # --- ส่งภาพเข้า LINE (ไม่บังคับ) ---
+  # LINE รับภาพเฉพาะจาก URL แบบ HTTPS ที่เข้าถึงได้จากอินเทอร์เน็ต
+  # ถ้าเว้นว่าง จะส่งเฉพาะข้อความ
+  public_base_url:          # เช่น "https://meteor.example.com/img"
+  public_dir: public          # โฟลเดอร์ที่ web server เปิดให้เข้าถึงผ่าน public_base_url
+

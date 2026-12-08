@@ -1,0 +1,34 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>METEOR-M2 4 2026-11-24_0237_METEOR-M2-4 — สถานีรับภาพดาวเทียม METEOR</title><link rel="stylesheet" href="../style.css"></head><body><header><a href="../index.html">← ทุกรอบ</a><h1>METEOR-M2 4</h1><div class="muted">2026-11-24_0237_METEOR-M2-4</div></header><main><table><tr><td>ดาวเทียม</td><td>METEOR-M2 4</td></tr><tr><td>เริ่ม</td><td>24/11/2026 02:37</td></tr><tr><td>สิ้นสุด</td><td>24/11/2026 02:47</td></tr><tr><td>มุมเงยสูงสุด</td><td>37.3475°</td></tr><tr><td>ความถี่</td><td>137.9 MHz</td></tr><tr><td>ผล</td><td>ไม่สำเร็จ</td></tr><tr><td>ไปป์ไลน์</td><td>-</td></tr><tr><td>สัญญาณเหนือ noise</td><td>-</td></tr></table><h2>ดาวน์โหลด</h2><div><a class="btn" href="../files/2026-11-24_0237_METEOR-M2-4/summary.json">summary.json</a><a class="btn" href="../files/2026-11-24_0237_METEOR-M2-4/satdump.log">satdump.log</a></div><h2>ภาพ (0)</h2><p class=muted>ไม่มีภาพ</p><h2>ผลวิเคราะห์</h2><pre>==== ผลวิเคราะห์รอบ 2026-11-24_0237_METEOR-M2-4 ====
+ดาวเทียม: METEOR-M2 4   ความถี่: 137.9000 MHz   มุมเงยสูงสุด: 37.3475°
+ผลรอบนี้: ❌ ไม่สำเร็จ
+ความยาวรอบ (ตามการคำนวณ): 9.7972 นาที
+
+[1] การบันทึก IQ
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 632
+  ! usb_claim_interface error -6
+  ! [19:37:17 - 23/11/2026] (E) Fatal error starting device : Could not open RTL-SDR device! =&gt; t/rtlsdr_sdr.cpp:214
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 615
+  ! usb_claim_interface error -6
+  ! [19:37:34 - 23/11/2026] (E) Fatal error starting device : Could not open RTL-SDR device! =&gt; t/rtlsdr_sdr.cpp:214
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 598
+  ! usb_claim_interface error -6
+  ! [19:37:51 - 23/11/2026] (E) Fatal error starting device : Could not open RTL-SDR device! =&gt; t/rtlsdr_sdr.cpp:214
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 581
+  ! usb_claim_interface error -6
+  ! [19:38:08 - 23/11/2026] (E) Fatal error starting device : Could not open RTL-SDR device! =&gt; t/rtlsdr_sdr.cpp:214
+  ไม่มีไฟล์ IQ
+
+[3] การถอดรหัส (SatDump)
+  ไม่ได้สั่งถอดรหัส
+
+[4] ไฟล์ผลลัพธ์
+  ภาพทั้งหมด 0 ไฟล์ (ผ่านเกณฑ์ 0, เล็กกว่าเกณฑ์ 50000 ไบต์ 0)
+
+==== สรุปสาเหตุ ====
+❌ RTL-SDR ถูกโปรแกรมอื่นใช้อยู่ตอนเริ่มบันทึก (usb_claim_interface error -6)
+
+==== สิ่งที่ควรทำต่อ ====
+1. หาโปรแกรมที่ถือ RTL-SDR: sudo systemctl stop meteor-rx แล้วรัน pgrep -af &#x27;satdump|rtl_|gqrx|sdr|dump1090&#x27; และ sudo fuser -v /dev/bus/usb/*/*
+2. ปิดโปรแกรมนั้น (sudo kill &lt;PID&gt;) หรือปิด service/container ที่ใช้ SDR แล้ว rtl_test -t ต้องไม่ขึ้น usb_claim
+3. ห้ามเปิด SatDump GUI / rtl_test / selftest --sdr ระหว่างดาวเทียมผ่าน; ถ้าหาไม่เจอให้ sudo reboot
+</pre></main></body></html>

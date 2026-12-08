@@ -1,0 +1,40 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>METEOR-M2 3 2026-11-28_0951_METEOR-M2-3 — สถานีรับภาพดาวเทียม METEOR</title><link rel="stylesheet" href="../style.css"></head><body><header><a href="../index.html">← ทุกรอบ</a><h1>METEOR-M2 3</h1><div class="muted">2026-11-28_0951_METEOR-M2-3</div></header><main><table><tr><td>ดาวเทียม</td><td>METEOR-M2 3</td></tr><tr><td>เริ่ม</td><td>28/11/2026 09:51</td></tr><tr><td>สิ้นสุด</td><td>28/11/2026 10:01</td></tr><tr><td>มุมเงยสูงสุด</td><td>43.2189°</td></tr><tr><td>ความถี่</td><td>137.9 MHz</td></tr><tr><td>ผล</td><td>ไม่สำเร็จ</td></tr><tr><td>ไปป์ไลน์</td><td>-</td></tr><tr><td>สัญญาณเหนือ noise</td><td>1.1953 dB</td></tr></table><h2>ดาวน์โหลด</h2><div><a class="btn" href="../files/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt/meteor_m2-x_lrpt.cadu" download>⬇ meteor_m2-x_lrpt.cadu</a><a class="btn" href="../files/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k/meteor_m2-x_lrpt_80k.cadu" download>⬇ meteor_m2-x_lrpt_80k.cadu</a><a class="btn" href="../files/2026-11-28_0951_METEOR-M2-3/summary.json">summary.json</a><a class="btn" href="../files/2026-11-28_0951_METEOR-M2-3/satdump.log">satdump.log</a></div><h2>ภาพ (0)</h2><p class=muted>ไม่มีภาพ</p><h2>Waterfall</h2><a href="../files/2026-11-28_0951_METEOR-M2-3/waterfall.png"><img class="wf" loading="lazy" src="../thumbs/2026-11-28_0951_METEOR-M2-3/waterfall.png.jpg" alt="waterfall"></a><h2>ผลวิเคราะห์</h2><pre>==== ผลวิเคราะห์รอบ 2026-11-28_0951_METEOR-M2-3 ====
+ดาวเทียม: METEOR-M2 3   ความถี่: 137.9000 MHz   มุมเงยสูงสุด: 43.2189°
+ผลรอบนี้: ❌ ไม่สำเร็จ
+ความยาวรอบ (ตามการคำนวณ): 9.9966 นาที
+
+[1] การบันทึก IQ
+  คำสั่ง: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 644
+  ไฟล์: baseband.cs8 1313.9384 MB = บันทึกได้ 10.6929 นาที
+
+[2] สัญญาณในไฟล์ IQ
+  RMS 8.3594   อิ่มตัว (clipping) 0.0000%
+  แถบ LRPT ตรงกลาง (±60 kHz): สูงกว่า noise สูงสุด 1.0987 dB ที่นาทีที่ 3.8000 (มุมเงยขณะนั้น 33.5576°)
+  สัญญาณกว้างที่แรงที่สุดในทั้งย่าน: 10.4331 dB ที่ 137.5689 MHz (เยื้องจากกลาง -331.1250 kHz)
+  ℹ️ พบสัญญาณอื่นที่ 137.5689 MHz (ห่าง -331.1250 kHz) — ไกลเกินกว่าจะเป็น METEOR ที่ความถี่คลาด น่าจะเป็นดาวเทียมดวงอื่นหรือสัญญาณรบกวน ไม่ได้ใช้ตัดสินผล
+  ที่ความถี่ที่ตั้ง (±25 kHz): สูงกว่า noise สูงสุด 1.1953 dB ที่นาทีที่ 3.6000 (มุมเงยขณะนั้น 31.7781°)
+  ภาพ waterfall: /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/waterfall.png
+
+[3] การถอดรหัส (SatDump)
+  meteor_m2-x_lrpt: Peak SNR 0.0000 dB  Viterbi sync 0.0000%  Deframer sync 0.0000%  BER ต่ำสุด 0.4053
+  meteor_m2-x_lrpt_80k: Peak SNR 0.0000 dB  Viterbi sync 0.0000%  Deframer sync 0.0000%  BER ต่ำสุด 0.4285
+
+[4] ไฟล์ผลลัพธ์
+  decoded_meteor_m2-x_lrpt/meteor_m2-x_lrpt.cadu: 0.0000 MB
+  decoded_meteor_m2-x_lrpt_80k/meteor_m2-x_lrpt_80k.cadu: 0.0000 MB
+  ภาพทั้งหมด 0 ไฟล์ (ผ่านเกณฑ์ 0, เล็กกว่าเกณฑ์ 50000 ไบต์ 0)
+
+==== สรุปสาเหตุ ====
+❌ ไม่พบสัญญาณ LRPT ในไฟล์ IQ — ปัญหาอยู่ที่การรับสัญญาณ ไม่ใช่การถอดรหัส
+❌ มีสัญญาณแต่ Viterbi ไม่ sync เลย — โหมด/ความถี่ไม่ตรง หรือ SNR ไม่พอ
+
+==== สิ่งที่ควรทำต่อ ====
+1. ตรวจว่าดาวเทียมยังส่งที่ความถี่นี้ (อาจย้ายไป 137.1 MHz) แล้วแก้ frequency_hz
+2. ตรวจเสาอากาศ: ออกแบบสำหรับ 137 MHz, ตั้งในที่โล่งเห็นฟ้ากว้าง, ห่างจากอาคาร/ไฟฟ้า
+3. ถ้าสายนำสัญญาณยาวเกิน ~5 เมตร ให้ใช้ LNA ที่เสา + เปิด bias_tee
+4. ดูว่าดาวเทียมใช้โหมด 72k หรือ 80k ช่วงนี้ (เว็บติดตามสถานะ Meteor) แล้วตั้ง pipeline ให้ตรง
+5. ลองถอดซ้ำด้วยคำสั่ง meteor_rx.py decode กับไฟล์ IQ นี้หลังแก้ค่า
+
+ถอดรหัสไฟล์นี้ซ้ำหลังแก้ค่า:
+  ./venv/bin/python meteor_rx.py decode /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband.cs8 --sat &quot;METEOR-M2 3&quot;
+</pre></main></body></html>

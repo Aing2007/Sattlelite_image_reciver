@@ -1,0 +1,1230 @@
+2026-11-23 13:26:31 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 13:26:53 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 13:27:02 [INFO] เริ่มทำงาน สถานี 13.7563, 100.5018
+2026-11-23 13:27:03 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-23 13:27:04 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-23 13:27:04 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:57 → 14:15:29 สูงสุด 25.0279° (8.5294 นาที) (อีก 39.3778 นาที)
+2026-11-23 13:28:56 [INFO] เริ่มทำงาน สถานี 13.7563, 100.5018
+2026-11-23 13:28:56 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:57 → 14:15:29 สูงสุด 25.0279° (8.5294 นาที) (อีก 37.5195 นาที)
+2026-11-23 13:39:31 [INFO] เริ่มทำงาน สถานี 13.7563, 100.5018
+2026-11-23 13:39:31 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:57 → 14:15:29 สูงสุด 25.0279° (8.5296 นาที) (อีก 26.9383 นาที)
+2026-11-23 13:45:03 [INFO] เริ่มทำงาน สถานี 13.7563, 100.5018
+2026-11-23 13:45:03 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:57 → 14:15:29 สูงสุด 25.0279° (8.5292 นาที) (อีก 21.3967 นาที)
+2026-11-23 13:48:06 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 13:53:28 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 13:53:28 [INFO] หยุดทำงาน
+2026-11-23 13:53:28 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 13:53:28 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:52 → 14:15:30 สูงสุด 25.7079° (8.6301 นาที) (อีก 12.9049 นาที)
+2026-11-23 14:06:22 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 562 วินาที (ไฟล์ประมาณ 1.1510 GB)
+2026-11-23 14:06:22 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 562
+2026-11-23 14:06:24 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/satdump.log
+2026-11-23 14:06:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:06:25 [INFO] จบรอบ 2026-11-23_1406_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:06:27 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-23 14:06:28 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-23 14:06:29 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:52 → 14:15:30 สูงสุด 25.7079° (8.6300 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:06:29 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 555 วินาที (ไฟล์ประมาณ 1.1366 GB)
+2026-11-23 14:06:29 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 555
+2026-11-23 14:06:31 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/satdump.log
+2026-11-23 14:06:32 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:06:32 [INFO] จบรอบ 2026-11-23_1406_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:06:36 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:52 → 14:15:30 สูงสุด 25.7079° (8.6303 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:06:36 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 548 วินาที (ไฟล์ประมาณ 1.1223 GB)
+2026-11-23 14:06:36 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 548
+2026-11-23 14:06:38 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/satdump.log
+2026-11-23 14:06:39 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:06:39 [INFO] จบรอบ 2026-11-23_1406_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:06:43 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:52 → 14:15:30 สูงสุด 25.7079° (8.6301 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:06:43 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 541 วินาที (ไฟล์ประมาณ 1.1080 GB)
+2026-11-23 14:06:43 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 541
+2026-11-23 14:06:45 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/satdump.log
+2026-11-23 14:06:46 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:06:46 [INFO] จบรอบ 2026-11-23_1406_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:06:50 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:06:52 → 14:15:30 สูงสุด 25.7079° (8.6300 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:06:50 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 534 วินาที (ไฟล์ประมาณ 1.0936 GB)
+2026-11-23 14:06:50 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 534
+2026-11-23 14:06:52 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1406_METEOR-M2-4/satdump.log
+2026-11-23 14:06:53 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:06:53 [INFO] จบรอบ 2026-11-23_1406_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:06:57 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 14:06:57 [INFO] หยุดทำงาน
+2026-11-23 14:06:58 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-23 14:06:59 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-23 14:07:01 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:02 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 14:07:02 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:02 → 14:15:30 สูงสุด 25.7079° (8.4742 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:02 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 523 วินาที (ไฟล์ประมาณ 1.0711 GB)
+2026-11-23 14:07:02 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 523
+2026-11-23 14:07:04 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:04 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:04 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:09 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:09 → 14:15:30 สูงสุด 25.7079° (8.3573 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:09 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 516 วินาที (ไฟล์ประมาณ 1.0568 GB)
+2026-11-23 14:07:09 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 516
+2026-11-23 14:07:11 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:11 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:11 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:16 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:16 → 14:15:30 สูงสุด 25.7079° (8.2400 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:16 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 509 วินาที (ไฟล์ประมาณ 1.0424 GB)
+2026-11-23 14:07:16 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 509
+2026-11-23 14:07:18 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:18 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:18 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:23 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:23 → 14:15:30 สูงสุด 25.7079° (8.1228 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:23 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 502 วินาที (ไฟล์ประมาณ 1.0281 GB)
+2026-11-23 14:07:23 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 502
+2026-11-23 14:07:25 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:25 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:30 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:30 → 14:15:30 สูงสุด 25.7079° (8.0059 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:30 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 495 วินาที (ไฟล์ประมาณ 1.0138 GB)
+2026-11-23 14:07:30 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 495
+2026-11-23 14:07:32 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:32 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:32 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:37 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:37 → 14:15:30 สูงสุด 25.7079° (7.8887 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:37 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 488 วินาที (ไฟล์ประมาณ 0.9994 GB)
+2026-11-23 14:07:37 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 488
+2026-11-23 14:07:39 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:39 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:39 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:44 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:44 → 14:15:30 สูงสุด 25.7079° (7.7718 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:44 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 481 วินาที (ไฟล์ประมาณ 0.9851 GB)
+2026-11-23 14:07:44 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 481
+2026-11-23 14:07:46 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:46 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:46 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:51 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:51 → 14:15:30 สูงสุด 25.7079° (7.6546 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:51 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 474 วินาที (ไฟล์ประมาณ 0.9708 GB)
+2026-11-23 14:07:51 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 474
+2026-11-23 14:07:53 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:07:53 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:07:53 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:07:58 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:07:58 → 14:15:30 สูงสุด 25.7079° (7.5373 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:07:58 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 467 วินาที (ไฟล์ประมาณ 0.9564 GB)
+2026-11-23 14:07:58 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 467
+2026-11-23 14:08:00 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1407_METEOR-M2-4/satdump.log
+2026-11-23 14:08:00 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:00 [INFO] จบรอบ 2026-11-23_1407_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:05 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:05 → 14:15:30 สูงสุด 25.7079° (7.4205 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:05 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 460 วินาที (ไฟล์ประมาณ 0.9421 GB)
+2026-11-23 14:08:05 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 460
+2026-11-23 14:08:07 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:07 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:07 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:12 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:12 → 14:15:30 สูงสุด 25.7079° (7.3032 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:12 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 453 วินาที (ไฟล์ประมาณ 0.9277 GB)
+2026-11-23 14:08:12 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 453
+2026-11-23 14:08:14 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:14 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:14 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:19 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:19 → 14:15:30 สูงสุด 25.7079° (7.1859 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:19 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 446 วินาที (ไฟล์ประมาณ 0.9134 GB)
+2026-11-23 14:08:19 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 446
+2026-11-23 14:08:21 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:21 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:21 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:26 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:26 → 14:15:30 สูงสุด 25.7079° (7.0691 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:26 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 439 วินาที (ไฟล์ประมาณ 0.8991 GB)
+2026-11-23 14:08:26 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 439
+2026-11-23 14:08:28 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:28 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:28 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:33 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:33 → 14:15:30 สูงสุด 25.7079° (6.9516 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:33 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 432 วินาที (ไฟล์ประมาณ 0.8847 GB)
+2026-11-23 14:08:33 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 432
+2026-11-23 14:08:35 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:35 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:35 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:40 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:40 → 14:15:30 สูงสุด 25.7079° (6.8348 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:40 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 425 วินาที (ไฟล์ประมาณ 0.8704 GB)
+2026-11-23 14:08:40 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 425
+2026-11-23 14:08:42 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:42 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:42 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:47 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:47 → 14:15:30 สูงสุด 25.7079° (6.7177 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:47 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 418 วินาที (ไฟล์ประมาณ 0.8561 GB)
+2026-11-23 14:08:47 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 418
+2026-11-23 14:08:49 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:49 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:49 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:08:54 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:08:54 → 14:15:30 สูงสุด 25.7079° (6.6004 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:08:54 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 411 วินาที (ไฟล์ประมาณ 0.8417 GB)
+2026-11-23 14:08:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 411
+2026-11-23 14:08:56 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1408_METEOR-M2-4/satdump.log
+2026-11-23 14:08:56 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:08:56 [INFO] จบรอบ 2026-11-23_1408_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:01 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:01 → 14:15:30 สูงสุด 25.7079° (6.4836 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:01 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 403 วินาที (ไฟล์ประมาณ 0.8253 GB)
+2026-11-23 14:09:01 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 403
+2026-11-23 14:09:03 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:03 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:03 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:08 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:08 → 14:15:30 สูงสุด 25.7079° (6.3663 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:08 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 396 วินาที (ไฟล์ประมาณ 0.8110 GB)
+2026-11-23 14:09:08 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 396
+2026-11-23 14:09:10 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:12 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:12 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:15 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:15 → 14:15:30 สูงสุด 25.7079° (6.2490 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:15 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 389 วินาที (ไฟล์ประมาณ 0.7967 GB)
+2026-11-23 14:09:15 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 389
+2026-11-23 14:09:17 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:18 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:18 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:22 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:22 → 14:15:30 สูงสุด 25.7079° (6.1322 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:22 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 382 วินาที (ไฟล์ประมาณ 0.7823 GB)
+2026-11-23 14:09:22 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 382
+2026-11-23 14:09:24 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:25 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:29 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:29 → 14:15:30 สูงสุด 25.7079° (6.0149 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:29 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 375 วินาที (ไฟล์ประมาณ 0.7680 GB)
+2026-11-23 14:09:29 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 375
+2026-11-23 14:09:31 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:32 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:32 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:36 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:36 → 14:15:30 สูงสุด 25.7079° (5.8977 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:36 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 368 วินาที (ไฟล์ประมาณ 0.7537 GB)
+2026-11-23 14:09:36 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 368
+2026-11-23 14:09:38 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:39 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:39 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:43 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:43 → 14:15:30 สูงสุด 25.7079° (5.7808 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:43 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 361 วินาที (ไฟล์ประมาณ 0.7393 GB)
+2026-11-23 14:09:43 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 361
+2026-11-23 14:09:45 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:46 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:46 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:50 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:50 → 14:15:30 สูงสุด 25.7079° (5.6636 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:50 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 354 วินาที (ไฟล์ประมาณ 0.7250 GB)
+2026-11-23 14:09:50 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 354
+2026-11-23 14:09:52 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:09:53 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:09:53 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:09:57 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:09:57 → 14:15:30 สูงสุด 25.7079° (5.5463 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:09:57 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 347 วินาที (ไฟล์ประมาณ 0.7107 GB)
+2026-11-23 14:09:57 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 347
+2026-11-23 14:09:59 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1409_METEOR-M2-4/satdump.log
+2026-11-23 14:10:00 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:00 [INFO] จบรอบ 2026-11-23_1409_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:04 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:04 → 14:15:30 สูงสุด 25.7079° (5.4295 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:04 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 340 วินาที (ไฟล์ประมาณ 0.6963 GB)
+2026-11-23 14:10:04 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 340
+2026-11-23 14:10:06 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:07 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:07 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:11 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:11 → 14:15:30 สูงสุด 25.7079° (5.3122 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:11 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 333 วินาที (ไฟล์ประมาณ 0.6820 GB)
+2026-11-23 14:10:11 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 333
+2026-11-23 14:10:13 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:14 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:14 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:18 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:18 → 14:15:30 สูงสุด 25.7079° (5.1949 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:18 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 326 วินาที (ไฟล์ประมาณ 0.6676 GB)
+2026-11-23 14:10:18 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 326
+2026-11-23 14:10:20 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:21 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:21 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:25 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:25 → 14:15:30 สูงสุด 25.7079° (5.0781 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:25 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 319 วินาที (ไฟล์ประมาณ 0.6533 GB)
+2026-11-23 14:10:25 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 319
+2026-11-23 14:10:27 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:28 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:28 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:32 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:32 → 14:15:30 สูงสุด 25.7079° (4.9608 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:32 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 312 วินาที (ไฟล์ประมาณ 0.6390 GB)
+2026-11-23 14:10:32 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 312
+2026-11-23 14:10:34 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:35 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:35 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:39 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:39 → 14:15:30 สูงสุด 25.7079° (4.8440 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:40 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 305 วินาที (ไฟล์ประมาณ 0.6246 GB)
+2026-11-23 14:10:40 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 305
+2026-11-23 14:10:42 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:43 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:43 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:47 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:47 → 14:15:30 สูงสุด 25.7079° (4.7267 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:47 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 298 วินาที (ไฟล์ประมาณ 0.6103 GB)
+2026-11-23 14:10:47 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 298
+2026-11-23 14:10:49 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:49 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:49 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:10:54 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:10:54 → 14:15:30 สูงสุด 25.7079° (4.6095 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:10:54 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 291 วินาที (ไฟล์ประมาณ 0.5960 GB)
+2026-11-23 14:10:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 291
+2026-11-23 14:10:56 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1410_METEOR-M2-4/satdump.log
+2026-11-23 14:10:56 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:10:56 [INFO] จบรอบ 2026-11-23_1410_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:11:01 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:11:01 → 14:15:30 สูงสุด 25.7079° (4.4926 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:11:01 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 284 วินาที (ไฟล์ประมาณ 0.5816 GB)
+2026-11-23 14:11:01 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1411_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 284
+2026-11-23 14:11:03 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1411_METEOR-M2-4/satdump.log
+2026-11-23 14:11:03 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:11:03 [INFO] จบรอบ 2026-11-23_1411_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:11:08 [INFO] รอบถัดไป: METEOR-M2 4  23/11 14:11:08 → 14:15:30 สูงสุด 25.7079° (4.3753 นาที) (อีก 0.0000 นาที)
+2026-11-23 14:11:08 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 277 วินาที (ไฟล์ประมาณ 0.5673 GB)
+2026-11-23 14:11:08 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1411_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 277
+2026-11-23 14:11:10 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-23_1411_METEOR-M2-4/satdump.log
+2026-11-23 14:11:10 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:11:10 [INFO] จบรอบ 2026-11-23_1411_METEOR-M2-4: ไม่สำเร็จ
+2026-11-23 14:11:15 [INFO] รอบถัดไป: METEOR-M2 3  23/11 21:12:50 → 21:23:26 สูงสุด 82.8275° (10.5959 นาที) (อีก 421.0937 นาที)
+2026-11-23 14:18:32 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 14:18:32 [INFO] หยุดทำงาน
+2026-11-23 14:18:33 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 14:18:33 [INFO] รอบถัดไป: METEOR-M2 3  23/11 21:12:50 → 21:23:26 สูงสุด 82.8276° (10.5944 นาที) (อีก 413.7907 นาที)
+2026-11-23 14:18:52 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 14:21:47 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 14:21:47 [INFO] หยุดทำงาน
+2026-11-23 14:25:36 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-23 14:25:36 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-23 14:25:37 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 10 วินาที (ไฟล์ประมาณ 0.0205 GB)
+2026-11-23 14:25:37 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmp9_fyl_tv/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 10
+2026-11-23 14:25:48 [INFO] บันทึกเสร็จ: baseband.cs8 (18.8529 MB)
+2026-11-23 14:35:57 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-23 14:35:58 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-23 14:35:58 [INFO] เริ่มบันทึก RF 137.9 137.9000 MHz นาน 3 วินาที (ไฟล์ประมาณ 0.0061 GB)
+2026-11-23 14:35:58 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 0.0 --baseband_format s8 --timeout 3
+2026-11-23 14:36:03 [INFO] บันทึกเสร็จ: baseband.cs8 (6.1450 MB)
+2026-11-23 14:36:03 [INFO] เริ่มบันทึก RF 137.9 137.9000 MHz นาน 3 วินาที (ไฟล์ประมาณ 0.0061 GB)
+2026-11-23 14:36:03 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 20.7 --baseband_format s8 --timeout 3
+2026-11-23 14:36:08 [INFO] บันทึกเสร็จ: baseband.cs8 (6.1450 MB)
+2026-11-23 14:36:08 [INFO] เริ่มบันทึก RF 137.9 137.9000 MHz นาน 3 วินาที (ไฟล์ประมาณ 0.0061 GB)
+2026-11-23 14:36:08 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 36.4 --baseband_format s8 --timeout 3
+2026-11-23 14:36:13 [INFO] บันทึกเสร็จ: baseband.cs8 (5.9361 MB)
+2026-11-23 14:36:13 [INFO] เริ่มบันทึก RF 137.9 137.9000 MHz นาน 3 วินาที (ไฟล์ประมาณ 0.0061 GB)
+2026-11-23 14:36:13 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 3
+2026-11-23 14:36:18 [INFO] บันทึกเสร็จ: baseband.cs8 (5.9361 MB)
+2026-11-23 14:36:18 [INFO] เริ่มบันทึก RF 88.5 88.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:18 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 88500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:21 [INFO] บันทึกเสร็จ: baseband.cs8 (1.6364 MB)
+2026-11-23 14:36:21 [INFO] เริ่มบันทึก RF 89.5 89.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:21 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 89500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:24 [INFO] บันทึกเสร็จ: baseband.cs8 (1.6364 MB)
+2026-11-23 14:36:24 [INFO] เริ่มบันทึก RF 90.5 90.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:24 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 90500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:27 [INFO] บันทึกเสร็จ: baseband.cs8 (1.4275 MB)
+2026-11-23 14:36:27 [INFO] เริ่มบันทึก RF 91.5 91.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:27 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 91500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:30 [INFO] บันทึกเสร็จ: baseband.cs8 (1.4275 MB)
+2026-11-23 14:36:31 [INFO] เริ่มบันทึก RF 92.5 92.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:31 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 92500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:34 [INFO] บันทึกเสร็จ: baseband.cs8 (1.4275 MB)
+2026-11-23 14:36:34 [INFO] เริ่มบันทึก RF 93.5 93.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:34 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 93500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:37 [INFO] บันทึกเสร็จ: baseband.cs8 (1.4275 MB)
+2026-11-23 14:36:37 [INFO] เริ่มบันทึก RF 94.5 94.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:37 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 94500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:40 [INFO] บันทึกเสร็จ: baseband.cs8 (1.2186 MB)
+2026-11-23 14:36:40 [INFO] เริ่มบันทึก RF 95.5 95.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:40 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 95500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:43 [INFO] บันทึกเสร็จ: baseband.cs8 (1.2186 MB)
+2026-11-23 14:36:43 [INFO] เริ่มบันทึก RF 96.5 96.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:43 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 96500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:46 [INFO] บันทึกเสร็จ: baseband.cs8 (1.2186 MB)
+2026-11-23 14:36:46 [INFO] เริ่มบันทึก RF 97.5 97.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:46 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 97500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:49 [INFO] บันทึกเสร็จ: baseband.cs8 (1.0271 MB)
+2026-11-23 14:36:49 [INFO] เริ่มบันทึก RF 98.5 98.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:49 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 98500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:52 [INFO] บันทึกเสร็จ: baseband.cs8 (1.0097 MB)
+2026-11-23 14:36:52 [INFO] เริ่มบันทึก RF 99.5 99.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:52 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 99500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:55 [INFO] บันทึกเสร็จ: baseband.cs8 (1.0097 MB)
+2026-11-23 14:36:55 [INFO] เริ่มบันทึก RF 100.5 100.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:55 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 100500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:36:58 [INFO] บันทึกเสร็จ: baseband.cs8 (1.0097 MB)
+2026-11-23 14:36:58 [INFO] เริ่มบันทึก RF 101.5 101.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:36:58 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 101500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:01 [INFO] บันทึกเสร็จ: baseband.cs8 (0.8182 MB)
+2026-11-23 14:37:01 [INFO] เริ่มบันทึก RF 102.5 102.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:01 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 102500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:04 [INFO] บันทึกเสร็จ: baseband.cs8 (0.8182 MB)
+2026-11-23 14:37:04 [INFO] เริ่มบันทึก RF 103.5 103.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:04 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 103500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:07 [INFO] บันทึกเสร็จ: baseband.cs8 (0.8182 MB)
+2026-11-23 14:37:07 [INFO] เริ่มบันทึก RF 104.5 104.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:07 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 104500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:10 [INFO] บันทึกเสร็จ: baseband.cs8 (0.8182 MB)
+2026-11-23 14:37:10 [INFO] เริ่มบันทึก RF 105.5 105.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:10 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 105500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:13 [INFO] บันทึกเสร็จ: baseband.cs8 (0.6093 MB)
+2026-11-23 14:37:13 [INFO] เริ่มบันทึก RF 106.5 106.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:13 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 106500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:16 [INFO] บันทึกเสร็จ: baseband.cs8 (0.6093 MB)
+2026-11-23 14:37:16 [INFO] เริ่มบันทึก RF 107.5 107.5000 MHz นาน 1 วินาที (ไฟล์ประมาณ 0.0020 GB)
+2026-11-23 14:37:16 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/tmpc99k55ok/baseband --source rtlsdr --samplerate 1024000 --frequency 107500000 --gain 20.7 --baseband_format s8 --timeout 1
+2026-11-23 14:37:19 [INFO] บันทึกเสร็จ: baseband.cs8 (0.6093 MB)
+2026-11-23 14:40:13 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 14:40:13 [INFO] รอบถัดไป: METEOR-M2 3  23/11 21:12:50 → 21:23:26 สูงสุด 82.8274° (10.5962 นาที) (อีก 392.1133 นาที)
+2026-11-23 17:40:13 [INFO] รอบถัดไป: METEOR-M2 3  23/11 21:12:50 → 21:23:26 สูงสุด 82.8277° (10.5957 นาที) (อีก 212.1120 นาที)
+2026-11-23 20:40:13 [INFO] รอบถัดไป: METEOR-M2 3  23/11 21:12:50 → 21:23:26 สูงสุด 82.8274° (10.5972 นาที) (อีก 32.1114 นาที)
+2026-11-23 21:12:20 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 680 วินาที (ไฟล์ประมาณ 1.3926 GB)
+2026-11-23 21:12:20 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-23_2112_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 680
+2026-11-23 21:23:42 [INFO] บันทึกเสร็จ: baseband.cs8 (1386.5298 MB)
+2026-11-23 21:23:42 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-23 21:23:42 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-23_2112_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-23_2112_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-23 21:23:47 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:46 → 02:47:34 สูงสุด 37.2576° (9.7913 นาที) (อีก 313.4827 นาที)
+2026-11-23 21:23:59 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-23 21:23:59 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-23 21:23:59 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-23_2112_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-23_2112_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-23 21:24:18 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-23 21:24:21 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 21:24:21 [INFO] จบรอบ 2026-11-23_2112_METEOR-M2-3: ไม่สำเร็จ
+2026-11-23 21:42:18 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 21:42:18 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:46 → 02:47:34 สูงสุด 37.2576° (9.7918 นาที) (อีก 294.9646 นาที)
+2026-11-23 23:05:13 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-23 23:15:52 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 23:15:52 [INFO] หยุดทำงาน
+2026-11-23 23:15:52 [INFO] เริ่มทำงาน สถานี 13.7286, 100.7757
+2026-11-23 23:15:52 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:46 → 02:47:34 สูงสุด 37.2576° (9.7919 นาที) (อีก 201.3957 นาที)
+2026-11-23 23:28:20 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-23 23:28:20 [INFO] หยุดทำงาน
+2026-11-23 23:28:20 [INFO] เริ่มทำงาน สถานี 13.6954, 100.7920
+2026-11-23 23:28:21 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:47 → 02:47:34 สูงสุด 37.3475° (9.7972 นาที) (อีก 188.9341 นาที)
+2026-11-24 00:24:35 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-24 00:24:35 [INFO] หยุดทำงาน
+2026-11-24 00:24:35 [INFO] เริ่มทำงาน สถานี 13.6954, 100.7920
+2026-11-24 00:24:35 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:47 → 02:47:34 สูงสุด 37.3475° (9.7968 นาที) (อีก 132.6860 นาที)
+2026-11-24 00:24:37 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 00:24:37 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-24 00:32:47 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-24 00:32:47 [INFO] หยุดทำงาน
+2026-11-24 00:32:47 [INFO] เริ่มทำงาน สถานี 13.6954, 100.7920
+2026-11-24 00:32:47 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:47 → 02:47:34 สูงสุด 37.3475° (9.7972 นาที) (อีก 124.4850 นาที)
+2026-11-24 01:37:47 [INFO] รอบถัดไป: METEOR-M2 4  24/11 02:37:47 → 02:47:34 สูงสุด 37.3475° (9.7972 นาที) (อีก 59.4995 นาที)
+2026-11-24 01:37:48 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 01:37:48 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-24 02:37:17 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 632 วินาที (ไฟล์ประมาณ 1.2943 GB)
+2026-11-24 02:37:17 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 632
+2026-11-24 02:37:19 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/satdump.log
+2026-11-24 02:37:19 [WARNING] RTL-SDR ถูกโปรแกรมอื่นใช้อยู่ (ลองใหม่ครั้งที่ 1/3 ใน 15 วินาที) โปรเซสที่พบ: 82289 satdump live meteor_m2-x_lrpt /home/pi/meteor_station/output/20261124_023546 --source rtlsdr --samplerate 1e6 --frequency 137.9e6 --satellite_number M2-4 --gain 20 --timeout 738
+2026-11-24 02:37:34 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 615 วินาที (ไฟล์ประมาณ 1.2595 GB)
+2026-11-24 02:37:34 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 615
+2026-11-24 02:37:36 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/satdump.log
+2026-11-24 02:37:36 [WARNING] RTL-SDR ถูกโปรแกรมอื่นใช้อยู่ (ลองใหม่ครั้งที่ 2/3 ใน 15 วินาที) โปรเซสที่พบ: 82289 satdump live meteor_m2-x_lrpt /home/pi/meteor_station/output/20261124_023546 --source rtlsdr --samplerate 1e6 --frequency 137.9e6 --satellite_number M2-4 --gain 20 --timeout 738
+2026-11-24 02:37:51 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 598 วินาที (ไฟล์ประมาณ 1.2247 GB)
+2026-11-24 02:37:51 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 598
+2026-11-24 02:37:53 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/satdump.log
+2026-11-24 02:37:53 [WARNING] RTL-SDR ถูกโปรแกรมอื่นใช้อยู่ (ลองใหม่ครั้งที่ 3/3 ใน 15 วินาที) โปรเซสที่พบ: 82289 satdump live meteor_m2-x_lrpt /home/pi/meteor_station/output/20261124_023546 --source rtlsdr --samplerate 1e6 --frequency 137.9e6 --satellite_number M2-4 --gain 20 --timeout 738
+2026-11-24 02:38:08 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 581 วินาที (ไฟล์ประมาณ 1.1899 GB)
+2026-11-24 02:38:08 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 581
+2026-11-24 02:38:10 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0237_METEOR-M2-4/satdump.log
+2026-11-24 02:38:10 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 02:38:10 [INFO] จบรอบ 2026-11-24_0237_METEOR-M2-4: ไม่สำเร็จ
+2026-11-24 02:38:16 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-24 02:38:17 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-24 02:38:17 [INFO] รอบถัดไป: METEOR-M2 3  24/11 09:43:43 → 09:54:05 สูงสุด 56.5658° (10.3652 นาที) (อีก 424.9380 นาที)
+2026-11-24 02:48:50 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-24 02:48:51 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-24 02:49:10 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-24 02:49:12 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-24 05:38:17 [INFO] รอบถัดไป: METEOR-M2 3  24/11 09:43:43 → 09:54:05 สูงสุด 56.5658° (10.3640 นาที) (อีก 244.9378 นาที)
+2026-11-24 08:38:17 [INFO] รอบถัดไป: METEOR-M2 3  24/11 09:43:43 → 09:54:05 สูงสุด 56.5658° (10.3655 นาที) (อีก 64.9369 นาที)
+2026-11-24 08:43:43 [INFO] รอบถัดไป: METEOR-M2 3  24/11 09:43:43 → 09:54:05 สูงสุด 56.5658° (10.3643 นาที) (อีก 59.4994 นาที)
+2026-11-24 08:43:45 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 08:43:45 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-24 09:43:13 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 666 วินาที (ไฟล์ประมาณ 1.3640 GB)
+2026-11-24 09:43:13 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0943_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 666
+2026-11-24 09:54:21 [INFO] บันทึกเสร็จ: baseband.cs8 (1360.5571 MB)
+2026-11-24 09:54:21 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-24 09:54:21 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0943_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0943_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 09:54:26 [INFO] รอบถัดไป: METEOR-M2 4  24/11 15:24:24 → 15:34:14 สูงสุด 38.8511° (9.8450 นาที) (อีก 329.4572 นาที)
+2026-11-24 09:54:37 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-24 09:54:37 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-24 09:54:37 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0943_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_0943_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 09:54:55 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-24 09:54:57 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 09:54:57 [INFO] จบรอบ 2026-11-24_0943_METEOR-M2-3: ไม่สำเร็จ
+2026-11-24 12:54:26 [INFO] รอบถัดไป: METEOR-M2 4  24/11 15:24:24 → 15:34:14 สูงสุด 38.8511° (9.8443 นาที) (อีก 149.4568 นาที)
+2026-11-24 14:24:24 [INFO] รอบถัดไป: METEOR-M2 4  24/11 15:24:24 → 15:34:14 สูงสุด 38.8511° (9.8438 นาที) (อีก 59.4995 นาที)
+2026-11-24 14:24:26 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 14:24:26 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-24 15:23:54 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 635 วินาที (ไฟล์ประมาณ 1.3005 GB)
+2026-11-24 15:23:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_1524_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 635
+2026-11-24 15:34:41 [INFO] บันทึกเสร็จ: baseband.cs8 (1296.2171 MB)
+2026-11-24 15:34:41 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-24 15:34:41 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_1524_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_1524_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 15:34:47 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-24 15:34:57 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-24 15:34:57 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-24 15:34:57 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_1524_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_1524_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 15:35:03 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: The read operation timed out
+2026-11-24 15:35:03 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 12.7642 ชม.)
+2026-11-24 15:35:03 [INFO] รอบถัดไป: METEOR-M2 3  24/11 20:49:49 → 21:00:06 สูงสุด 52.9907° (10.2687 นาที) (อีก 314.2826 นาที)
+2026-11-24 15:35:16 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-24 15:35:18 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 15:35:18 [INFO] จบรอบ 2026-11-24_1524_METEOR-M2-4: ไม่สำเร็จ
+2026-11-24 16:39:28 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-24 16:39:29 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-24 18:35:03 [INFO] รอบถัดไป: METEOR-M2 3  24/11 20:49:49 → 21:00:06 สูงสุด 52.9908° (10.2678 นาที) (อีก 134.2813 นาที)
+2026-11-24 19:49:49 [INFO] รอบถัดไป: METEOR-M2 3  24/11 20:49:49 → 21:00:06 สูงสุด 52.9908° (10.2684 นาที) (อีก 59.4995 นาที)
+2026-11-24 19:49:51 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 19:49:51 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-24 20:49:19 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 661 วินาที (ไฟล์ประมาณ 1.3537 GB)
+2026-11-24 20:49:19 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-24_2049_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 661
+2026-11-24 21:00:22 [INFO] บันทึกเสร็จ: baseband.cs8 (1345.2554 MB)
+2026-11-24 21:00:22 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-24 21:00:22 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_2049_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_2049_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 21:00:28 [INFO] รอบถัดไป: METEOR-M2 4  25/11 03:56:25 → 04:05:14 สูงสุด 26.9173° (8.8279 นาที) (อีก 415.4528 นาที)
+2026-11-24 21:00:38 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-24 21:00:38 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-24 21:00:38 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-24_2049_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-24_2049_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-24 21:00:56 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-24 21:00:59 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-24 21:00:59 [INFO] จบรอบ 2026-11-24_2049_METEOR-M2-3: ไม่สำเร็จ
+2026-11-24 22:36:29 [INFO] เริ่มทำงาน สถานี 13.6954, 100.7920
+2026-11-24 22:36:29 [INFO] รอบถัดไป: METEOR-M2 4  25/11 03:56:25 → 04:05:14 สูงสุด 26.9173° (8.8266 นาที) (อีก 319.4252 นาที)
+2026-11-25 21:15:14 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-25 21:15:14 [INFO] หยุดทำงาน
+2026-11-25 21:15:14 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-25 21:15:18 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:15:20 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:15:20 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 28.5975 ชม.)
+2026-11-25 21:15:21 [INFO] รอบถัดไป: METEOR-M2 4  26/11 03:34:12 → 03:44:26 สูงสุด 48.9765° (10.2436 นาที) (อีก 378.3550 นาที)
+2026-11-25 21:20:47 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:20:47 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:20:47 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 28.6884 ชม.)
+2026-11-25 21:21:50 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:21:51 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:21:51 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 28.7059 ชม.)
+2026-11-25 21:22:21 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:22:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:22:22 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 28.7146 ชม.)
+2026-11-25 21:22:23 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-25 21:35:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:35:05 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:35:05 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 28.9266 ชม.)
+2026-11-25 21:44:38 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:44:39 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-25 21:44:39 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 29.0860 ชม.)
+2026-11-26 00:15:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-26 00:15:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 ไม่สำเร็จ: HTTP Error 503: Service Unavailable
+2026-11-26 00:15:22 [WARNING] ใช้ TLE เดิมที่เก็บไว้ (อายุ 31.5981 ชม.)
+2026-11-26 00:15:22 [INFO] รอบถัดไป: METEOR-M2 4  26/11 03:34:12 → 03:44:26 สูงสุด 48.9766° (10.2436 นาที) (อีก 198.3225 นาที)
+2026-11-26 02:34:13 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-26 02:34:14 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-26 02:34:14 [INFO] รอบถัดไป: METEOR-M2 4  26/11 03:34:12 → 03:44:26 สูงสุด 48.9763° (10.2428 นาที) (อีก 59.4632 นาที)
+2026-11-26 02:34:16 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 02:34:16 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-26 03:33:42 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 659 วินาที (ไฟล์ประมาณ 1.3496 GB)
+2026-11-26 03:33:42 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0334_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 659
+2026-11-26 03:44:53 [INFO] บันทึกเสร็จ: baseband.cs8 (1346.2129 MB)
+2026-11-26 03:44:53 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-26 03:44:53 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0334_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0334_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 03:44:58 [INFO] รอบถัดไป: METEOR-M2 3  26/11 08:57:37 → 09:07:30 สูงสุด 39.8422° (9.8821 นาที) (อีก 312.1512 นาที)
+2026-11-26 03:45:09 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-26 03:45:09 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-26 03:45:09 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0334_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0334_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 03:45:28 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-26 03:45:30 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 03:45:30 [INFO] จบรอบ 2026-11-26_0334_METEOR-M2-4: ไม่สำเร็จ
+2026-11-26 06:44:58 [INFO] รอบถัดไป: METEOR-M2 3  26/11 08:57:37 → 09:07:30 สูงสุด 39.8422° (9.8823 นาที) (อีก 132.1509 นาที)
+2026-11-26 07:57:37 [INFO] รอบถัดไป: METEOR-M2 3  26/11 08:57:37 → 09:07:30 สูงสุด 39.8422° (9.8827 นาที) (อีก 59.4993 นาที)
+2026-11-26 07:57:38 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 07:57:38 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-26 08:57:07 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 637 วินาที (ไฟล์ประมาณ 1.3046 GB)
+2026-11-26 08:57:07 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0857_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 637
+2026-11-26 09:07:45 [INFO] บันทึกเสร็จ: baseband.cs8 (1302.8321 MB)
+2026-11-26 09:07:45 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-26 09:07:45 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0857_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0857_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 09:07:50 [INFO] รอบถัดไป: METEOR-M2 4  26/11 14:40:52 → 14:51:21 สูงสุด 63.2380° (10.4801 นาที) (อีก 332.5336 นาที)
+2026-11-26 09:08:01 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-26 09:08:01 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-26 09:08:01 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0857_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_0857_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 09:08:19 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-26 09:08:21 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 09:08:21 [INFO] จบรอบ 2026-11-26_0857_METEOR-M2-3: ไม่สำเร็จ
+2026-11-26 12:07:50 [INFO] รอบถัดไป: METEOR-M2 4  26/11 14:40:52 → 14:51:21 สูงสุด 63.2380° (10.4792 นาที) (อีก 152.5331 นาที)
+2026-11-26 13:40:52 [INFO] รอบถัดไป: METEOR-M2 4  26/11 14:40:52 → 14:51:21 สูงสุด 63.2380° (10.4794 นาที) (อีก 59.4991 นาที)
+2026-11-26 13:40:54 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 13:40:54 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-26 14:40:22 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 673 วินาที (ไฟล์ประมาณ 1.3783 GB)
+2026-11-26 14:40:22 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-26_1440_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 673
+2026-11-26 14:51:36 [INFO] บันทึกเสร็จ: baseband.cs8 (1367.4506 MB)
+2026-11-26 14:51:36 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-26 14:51:36 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_1440_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_1440_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 14:51:42 [INFO] อัปเดต TLE: METEOR-M2 3
+2026-11-26 14:51:44 [INFO] อัปเดต TLE: METEOR-M2 4
+2026-11-26 14:51:44 [INFO] รอบถัดไป: METEOR-M2 3  26/11 21:43:28 → 21:53:11 สูงสุด 37.2500° (9.7191 นาที) (อีก 411.2346 นาที)
+2026-11-26 14:51:53 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-26 14:51:53 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-26 14:51:53 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_1440_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_1440_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 14:52:11 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-26 14:52:13 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 14:52:13 [INFO] จบรอบ 2026-11-26_1440_METEOR-M2-4: ไม่สำเร็จ
+2026-11-26 17:51:11 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-26 17:51:11 [INFO] หยุดทำงาน
+2026-11-26 17:51:11 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-26 17:51:11 [INFO] รอบถัดไป: METEOR-M2 3  26/11 21:43:28 → 21:53:11 สูงสุด 37.2501° (9.7196 นาที) (อีก 231.7758 นาที)
+2026-11-26 17:51:13 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-26 17:51:13 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-26 17:52:06 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-26 17:52:06 [INFO] รอบถัดไป: METEOR-M2 3  26/11 21:43:28 → 21:53:11 สูงสุด 37.2504° (9.7210 นาที) (อีก 230.8626 นาที)
+2026-11-26 20:49:53 [INFO] รอบถัดไป: METEOR-M2 3  26/11 21:43:28 → 21:53:11 สูงสุด 37.2504° (9.7198 นาที) (อีก 53.0783 นาที)
+2026-11-26 20:49:55 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 20:49:55 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-26 21:42:58 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 628 วินาที (ไฟล์ประมาณ 1.2861 GB)
+2026-11-26 21:42:58 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-26_2143_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 628
+2026-11-26 21:53:29 [INFO] บันทึกเสร็จ: baseband.cs8 (1277.3990 MB)
+2026-11-26 21:53:29 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-26 21:53:29 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_2143_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_2143_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 21:53:34 [INFO] รอบถัดไป: METEOR-M2 4  27/11 03:12:24 → 03:23:05 สูงสุด 87.5485° (10.6864 นาที) (อีก 318.3365 นาที)
+2026-11-26 21:53:45 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-26 21:53:45 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-26 21:53:45 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-26_2143_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-26_2143_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-26 21:54:03 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-26 21:54:05 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-26 21:54:05 [INFO] จบรอบ 2026-11-26_2143_METEOR-M2-3: ไม่สำเร็จ
+2026-11-27 00:53:34 [INFO] รอบถัดไป: METEOR-M2 4  27/11 03:12:24 → 03:23:05 สูงสุด 87.5484° (10.6882 นาที) (อีก 138.3354 นาที)
+2026-11-27 02:12:24 [INFO] รอบถัดไป: METEOR-M2 4  27/11 03:12:24 → 03:23:05 สูงสุด 87.5480° (10.6879 นาที) (อีก 59.4994 นาที)
+2026-11-27 02:12:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-27 02:12:25 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-27 03:11:54 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 686 วินาที (ไฟล์ประมาณ 1.4049 GB)
+2026-11-27 03:11:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-27_0312_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 686
+2026-11-27 03:23:22 [INFO] บันทึกเสร็จ: baseband.cs8 (1401.7618 MB)
+2026-11-27 03:23:22 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-27 03:23:22 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-27_0312_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-27_0312_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-27 03:23:27 [INFO] รอบถัดไป: METEOR-M2 3  27/11 10:14:41 → 10:23:21 สูงสุด 26.0750° (8.6730 นาที) (อีก 410.7361 นาที)
+2026-11-27 03:23:39 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-27 03:23:39 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-27 03:23:39 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-27_0312_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-27_0312_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-27 03:23:59 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-27 03:24:01 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-27 03:24:01 [INFO] จบรอบ 2026-11-27_0312_METEOR-M2-4: ไม่สำเร็จ
+2026-11-27 06:23:28 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-27 06:23:29 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-27 06:23:29 [INFO] รอบถัดไป: METEOR-M2 3  27/11 10:14:41 → 10:23:22 สูงสุด 26.0747° (8.6746 นาที) (อีก 230.7020 นาที)
+2026-11-27 09:14:41 [INFO] รอบถัดไป: METEOR-M2 3  27/11 10:14:41 → 10:23:22 สูงสุด 26.0747° (8.6734 นาที) (อีก 59.4996 นาที)
+2026-11-27 09:14:42 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-27 09:14:42 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-27 09:47:40 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-27 09:47:41 [INFO] รอบถัดไป: METEOR-M2 3  27/11 10:14:41 → 10:23:22 สูงสุด 26.0747° (8.6737 นาที) (อีก 26.5099 นาที)
+2026-11-27 22:46:04 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-27 22:46:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-11-27 22:46:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-11-27 22:46:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-11-27 22:46:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [Errno -3] Temporary failure in name resolution>
+2026-11-27 22:46:04 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 16.3765 ชม.)
+2026-11-27 22:46:04 [INFO] ลบไฟล์ IQ เก่า 2026-11-24_1524_METEOR-M2-4/baseband.cs8
+2026-11-27 22:46:04 [INFO] ลบไฟล์ IQ เก่า 2026-11-24_0943_METEOR-M2-3/baseband.cs8
+2026-11-27 22:46:04 [INFO] ลบไฟล์ IQ เก่า 2026-11-24_2049_METEOR-M2-3/baseband.cs8
+2026-11-27 22:46:04 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:50:57 → 03:01:19 สูงสุด 52.0909° (10.3615 นาที) (อีก 244.3794 นาที)
+2026-11-27 23:08:32 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-27 23:08:33 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-27 23:08:34 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-27 23:08:34 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:50:57 → 03:01:19 สูงสุด 52.0896° (10.3605 นาที) (อีก 221.8876 นาที)
+2026-11-27 23:11:55 [INFO] เริ่มทำงาน สถานี 13.6505, 100.4852
+2026-11-27 23:11:55 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:50:57 → 03:01:19 สูงสุด 52.0896° (10.3612 นาที) (อีก 218.5342 นาที)
+2026-11-27 23:22:40 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-27 23:22:41 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-27 23:23:49 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-27 23:23:49 [INFO] หยุดทำงาน
+2026-11-27 23:23:50 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-11-27 23:23:50 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:51:07 → 03:01:35 สูงสุด 57.6885° (10.4724 นาที) (อีก 206.7830 นาที)
+2026-11-27 23:24:02 [INFO] ได้รับสัญญาณ 15 กำลังหยุด...
+2026-11-27 23:24:02 [INFO] หยุดทำงาน
+2026-11-27 23:24:02 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-11-27 23:24:02 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:51:07 → 03:01:35 สูงสุด 57.6885° (10.4747 นาที) (อีก 206.5803 นาที)
+2026-11-27 23:24:44 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-11-27 23:24:44 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:51:07 → 03:01:35 สูงสุด 57.6884° (10.4716 นาที) (อีก 205.8721 นาที)
+2026-11-27 23:39:48 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-27 23:39:49 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-27 23:42:24 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 01:59:11 [INFO] รอบถัดไป: METEOR-M2 4  28/11 02:51:07 → 03:01:35 สูงสุด 57.6885° (10.4730 นาที) (อีก 51.4294 นาที)
+2026-11-28 01:59:12 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 01:59:12 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-28 02:50:37 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 673 วินาที (ไฟล์ประมาณ 1.3783 GB)
+2026-11-28 02:50:37 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 673
+2026-11-28 03:02:01 [INFO] บันทึกเสร็จ: baseband.cs8 (1372.8297 MB)
+2026-11-28 03:02:01 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-28 03:02:01 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 03:02:06 [INFO] รอบถัดไป: METEOR-M2 3  28/11 09:51:07 → 10:01:07 สูงสุด 43.2189° (9.9990 นาที) (อีก 408.5155 นาที)
+2026-11-28 03:02:18 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-28 03:02:18 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-28 03:02:18 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0251_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 03:02:37 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-28 03:02:39 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 03:02:39 [INFO] จบรอบ 2026-11-28_0251_METEOR-M2-4: ไม่สำเร็จ
+2026-11-28 06:02:06 [INFO] รอบถัดไป: METEOR-M2 3  28/11 09:51:07 → 10:01:07 สูงสุด 43.2189° (9.9980 นาที) (อีก 228.5151 นาที)
+2026-11-28 08:51:07 [INFO] รอบถัดไป: METEOR-M2 3  28/11 09:51:07 → 10:01:07 สูงสุด 43.2189° (9.9966 นาที) (อีก 59.4995 นาที)
+2026-11-28 08:51:08 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 08:51:08 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-28 09:50:37 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 644 วินาที (ไฟล์ประมาณ 1.3189 GB)
+2026-11-28 09:50:37 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 644
+2026-11-28 10:01:23 [INFO] บันทึกเสร็จ: baseband.cs8 (1313.9384 MB)
+2026-11-28 10:01:23 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-28 10:01:23 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 10:01:28 [INFO] รอบถัดไป: METEOR-M2 4  28/11 15:38:03 → 15:46:52 สูงสุด 26.6387° (8.8094 นาที) (อีก 336.0885 นาที)
+2026-11-28 10:01:39 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-28 10:01:39 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-28 10:01:39 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 10:01:57 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-28 10:01:59 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 10:01:59 [INFO] จบรอบ 2026-11-28_0951_METEOR-M2-3: ไม่สำเร็จ
+2026-11-28 11:19:54 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-28 11:19:54 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 11:20:10 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-28 11:20:10 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-28 11:20:10 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_0951_METEOR-M2-3/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 11:20:28 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-28 13:01:29 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-28 13:01:30 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-28 13:01:30 [INFO] รอบถัดไป: METEOR-M2 4  28/11 15:38:03 → 15:46:52 สูงสุด 26.6395° (8.8099 นาที) (อีก 156.0482 นาที)
+2026-11-28 13:56:29 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-11-28 13:56:30 [INFO] รอบถัดไป: METEOR-M2 4  28/11 15:38:03 → 15:46:52 สูงสุด 26.6395° (8.8105 นาที) (อีก 101.0604 นาที)
+2026-11-28 14:22:17 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-28 14:22:18 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-28 14:51:35 [INFO] รอบถัดไป: METEOR-M2 4  28/11 15:38:03 → 15:46:52 สูงสุด 26.6395° (8.8100 นาที) (อีก 45.9625 นาที)
+2026-11-28 14:51:36 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 14:51:36 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-28 15:37:33 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 573 วินาที (ไฟล์ประมาณ 1.1735 GB)
+2026-11-28 15:37:33 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_1538_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 573
+2026-11-28 15:47:08 [INFO] บันทึกเสร็จ: baseband.cs8 (1163.6204 MB)
+2026-11-28 15:47:08 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-28 15:47:08 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_1538_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_1538_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 15:47:13 [INFO] รอบถัดไป: METEOR-M2 3  28/11 20:56:24 → 21:06:53 สูงสุด 65.9327° (10.4761 นาที) (อีก 308.6810 นาที)
+2026-11-28 15:47:22 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-28 15:47:22 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-28 15:47:22 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_1538_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_1538_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 15:47:38 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-28 15:47:40 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 15:47:40 [INFO] จบรอบ 2026-11-28_1538_METEOR-M2-4: ไม่สำเร็จ
+2026-11-28 18:47:13 [INFO] รอบถัดไป: METEOR-M2 3  28/11 20:56:24 → 21:06:53 สูงสุด 65.9327° (10.4749 นาที) (อีก 128.6805 นาที)
+2026-11-28 19:56:24 [INFO] รอบถัดไป: METEOR-M2 3  28/11 20:56:24 → 21:06:52 สูงสุด 65.9327° (10.4731 นาที) (อีก 59.4997 นาที)
+2026-11-28 19:56:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 19:56:25 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-28 20:55:54 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 673 วินาที (ไฟล์ประมาณ 1.3783 GB)
+2026-11-28 20:55:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-28_2056_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 673
+2026-11-28 21:07:08 [INFO] บันทึกเสร็จ: baseband.cs8 (1376.1024 MB)
+2026-11-28 21:07:08 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-28 21:07:08 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-28_2056_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-28_2056_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-28 21:07:13 [INFO] รอบถัดไป: METEOR-M2 4  29/11 02:30:00 → 02:39:26 สูงสุด 32.0201° (9.4297 นาที) (อีก 322.2869 นาที)
+2026-11-28 21:07:56 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-28 21:07:57 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-28 21:07:58 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-28 21:08:00 [INFO] จบรอบ 2026-11-28_2056_METEOR-M2-3: สำเร็จ
+2026-11-29 00:07:13 [INFO] รอบถัดไป: METEOR-M2 4  29/11 02:30:00 → 02:39:26 สูงสุด 32.0201° (9.4291 นาที) (อีก 142.2868 นาที)
+2026-11-29 01:30:00 [INFO] รอบถัดไป: METEOR-M2 4  29/11 02:30:00 → 02:39:26 สูงสุด 32.0201° (9.4293 นาที) (อีก 59.4992 นาที)
+2026-11-29 01:30:01 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 01:30:01 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-29 02:29:30 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 610 วินาที (ไฟล์ประมาณ 1.2493 GB)
+2026-11-29 02:29:30 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0230_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 610
+2026-11-29 02:39:42 [INFO] บันทึกเสร็จ: baseband.cs8 (1246.9002 MB)
+2026-11-29 02:39:42 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-29 02:39:42 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0230_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0230_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-29 02:39:49 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-29 02:39:50 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-29 02:39:50 [INFO] รอบถัดไป: METEOR-M2 3  29/11 09:27:39 → 09:38:16 สูงสุด 81.6208° (10.6160 นาที) (อีก 407.3120 นาที)
+2026-11-29 02:40:20 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-29 02:40:22 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-29 02:40:22 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 02:40:23 [INFO] จบรอบ 2026-11-29_0230_METEOR-M2-4: สำเร็จ
+2026-11-29 05:39:50 [INFO] ลบไฟล์ IQ เก่า 2026-11-26_0334_METEOR-M2-4/baseband.cs8
+2026-11-29 05:39:50 [INFO] รอบถัดไป: METEOR-M2 3  29/11 09:27:39 → 09:38:16 สูงสุด 81.6209° (10.6172 นาที) (อีก 227.3117 นาที)
+2026-11-29 08:27:39 [INFO] รอบถัดไป: METEOR-M2 3  29/11 09:27:39 → 09:38:16 สูงสุด 81.6207° (10.6168 นาที) (อีก 59.4987 นาที)
+2026-11-29 08:27:40 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 08:27:40 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-29 09:27:09 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 682 วินาที (ไฟล์ประมาณ 1.3967 GB)
+2026-11-29 09:27:09 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0927_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 682
+2026-11-29 09:40:31 [WARNING] หยุดโปรเซส (หมดเวลา)
+2026-11-29 09:40:32 [INFO] บันทึกเสร็จ: baseband.cs8 (1279.6621 MB)
+2026-11-29 09:40:32 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-29 09:40:32 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0927_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-29_0927_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-29 09:40:37 [INFO] ลบไฟล์ IQ เก่า 2026-11-26_0857_METEOR-M2-3/baseband.cs8
+2026-11-29 09:40:37 [INFO] รอบถัดไป: METEOR-M2 4  29/11 15:15:44 → 15:25:55 สูงสุด 47.5718° (10.1844 นาที) (อีก 334.6190 นาที)
+2026-11-29 09:41:09 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-29 09:41:10 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-29 09:41:10 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 09:41:12 [INFO] จบรอบ 2026-11-29_0927_METEOR-M2-3: สำเร็จ
+2026-11-29 12:40:37 [INFO] รอบถัดไป: METEOR-M2 4  29/11 15:15:44 → 15:25:55 สูงสุด 47.5718° (10.1835 นาที) (อีก 154.6188 นาที)
+2026-11-29 14:15:44 [INFO] รอบถัดไป: METEOR-M2 4  29/11 15:15:44 → 15:25:55 สูงสุด 47.5718° (10.1846 นาที) (อีก 59.4994 นาที)
+2026-11-29 14:15:45 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 14:15:45 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-29 15:15:14 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 656 วินาที (ไฟล์ประมาณ 1.3435 GB)
+2026-11-29 15:15:14 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-29_1515_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 656
+2026-11-29 15:26:12 [INFO] บันทึกเสร็จ: baseband.cs8 (1340.1897 MB)
+2026-11-29 15:26:12 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-29 15:26:12 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-29_1515_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-29_1515_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-29 15:26:18 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-11-29 15:26:19 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-29 15:26:19 [INFO] ลบไฟล์ IQ เก่า 2026-11-26_1440_METEOR-M2-4/baseband.cs8
+2026-11-29 15:26:19 [INFO] รอบถัดไป: METEOR-M2 3  29/11 20:33:44 → 20:43:15 สูงสุด 34.8910° (9.5217 นาที) (อีก 306.9178 นาที)
+2026-11-29 15:26:44 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-29 15:26:45 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-29 15:26:45 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 15:26:46 [INFO] จบรอบ 2026-11-29_1515_METEOR-M2-4: สำเร็จ
+2026-11-29 18:26:19 [INFO] รอบถัดไป: METEOR-M2 3  29/11 20:33:44 → 20:43:15 สูงสุด 34.8910° (9.5220 นาที) (อีก 126.9172 นาที)
+2026-11-29 19:33:44 [INFO] รอบถัดไป: METEOR-M2 3  29/11 20:33:44 → 20:43:15 สูงสุด 34.8910° (9.5222 นาที) (อีก 59.4993 นาที)
+2026-11-29 19:33:46 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 19:33:46 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-29 20:33:14 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 616 วินาที (ไฟล์ประมาณ 1.2616 GB)
+2026-11-29 20:33:14 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-29_2033_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 616
+2026-11-29 20:43:31 [INFO] บันทึกเสร็จ: baseband.cs8 (1259.3121 MB)
+2026-11-29 20:43:31 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-29 20:43:31 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-29_2033_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-29_2033_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-29 20:43:36 [INFO] รอบถัดไป: METEOR-M2 4  30/11 03:48:15 → 03:57:33 สูงสุด 31.0592° (9.2966 นาที) (อีก 424.1479 นาที)
+2026-11-29 20:43:59 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-29 20:44:00 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-29 20:44:01 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-29 20:44:01 [INFO] จบรอบ 2026-11-29_2033_METEOR-M2-3: สำเร็จ
+2026-11-29 23:43:36 [INFO] ลบไฟล์ IQ เก่า 2026-11-26_2143_METEOR-M2-3/baseband.cs8
+2026-11-29 23:43:36 [INFO] รอบถัดไป: METEOR-M2 4  30/11 03:48:15 → 03:57:33 สูงสุด 31.0592° (9.2965 นาที) (อีก 244.1472 นาที)
+2026-11-30 02:43:36 [INFO] รอบถัดไป: METEOR-M2 4  30/11 03:48:15 → 03:57:33 สูงสุด 31.0592° (9.2945 นาที) (อีก 64.1471 นาที)
+2026-11-30 02:48:15 [INFO] รอบถัดไป: METEOR-M2 4  30/11 03:48:15 → 03:57:33 สูงสุด 31.0592° (9.2968 นาที) (อีก 59.4994 นาที)
+2026-11-30 02:48:16 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 02:48:16 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-30 03:47:45 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 602 วินาที (ไฟล์ประมาณ 1.2329 GB)
+2026-11-30 03:47:45 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0348_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 602
+2026-11-30 03:57:48 [INFO] บันทึกเสร็จ: baseband.cs8 (1228.3433 MB)
+2026-11-30 03:57:48 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-30 03:57:48 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0348_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0348_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-30 03:58:03 [WARNING] meteor_m2-x_lrpt ไม่ได้ภาพ
+2026-11-30 03:58:03 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt_80k
+2026-11-30 03:58:03 [INFO] รัน: satdump meteor_m2-x_lrpt_80k baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0348_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0348_METEOR-M2-4/decoded_meteor_m2-x_lrpt_80k --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-30 03:58:08 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error timed out>
+2026-11-30 03:58:20 [WARNING] meteor_m2-x_lrpt_80k ไม่ได้ภาพ
+2026-11-30 03:58:21 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 03:58:22 [INFO] จบรอบ 2026-11-30_0348_METEOR-M2-4: ไม่สำเร็จ
+2026-11-30 03:58:39 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error timed out>
+2026-11-30 03:58:40 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-11-30 03:58:40 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 0.0000 ชม.)
+2026-11-30 03:58:40 [INFO] ลบไฟล์ IQ เก่า 2026-11-27_0312_METEOR-M2-4/baseband.cs8
+2026-11-30 03:58:40 [INFO] รอบถัดไป: METEOR-M2 3  30/11 09:04:36 → 09:14:56 สูงสุด 53.6537° (10.3409 นาที) (อีก 305.4335 นาที)
+2026-11-30 06:58:40 [INFO] รอบถัดไป: METEOR-M2 3  30/11 09:04:36 → 09:14:56 สูงสุด 53.6537° (10.3424 นาที) (อีก 125.4326 นาที)
+2026-11-30 08:04:36 [INFO] รอบถัดไป: METEOR-M2 3  30/11 09:04:36 → 09:14:56 สูงสุด 53.6537° (10.3419 นาที) (อีก 59.4997 นาที)
+2026-11-30 08:04:37 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 08:04:37 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-11-30 09:04:06 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 665 วินาที (ไฟล์ประมาณ 1.3619 GB)
+2026-11-30 09:04:06 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0904_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 665
+2026-11-30 09:15:13 [INFO] บันทึกเสร็จ: baseband.cs8 (1358.2940 MB)
+2026-11-30 09:15:13 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-30 09:15:13 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0904_METEOR-M2-3/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-30_0904_METEOR-M2-3/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-30 09:15:18 [INFO] รอบถัดไป: METEOR-M2 4  30/11 14:53:54 → 15:04:31 สูงสุด 85.9951° (10.6282 นาที) (อีก 338.0958 นาที)
+2026-11-30 09:16:00 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-30 09:16:01 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-30 09:16:02 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 09:16:04 [INFO] จบรอบ 2026-11-30_0904_METEOR-M2-3: สำเร็จ
+2026-11-30 12:15:18 [INFO] รอบถัดไป: METEOR-M2 4  30/11 14:53:54 → 15:04:31 สูงสุด 85.9952° (10.6292 นาที) (อีก 158.0958 นาที)
+2026-11-30 13:53:54 [INFO] รอบถัดไป: METEOR-M2 4  30/11 14:53:54 → 15:04:31 สูงสุด 85.9949° (10.6290 นาที) (อีก 59.4992 นาที)
+2026-11-30 13:53:55 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 13:53:55 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-11-30 14:53:24 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 682 วินาที (ไฟล์ประมาณ 1.3967 GB)
+2026-11-30 14:53:24 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-11-30_1453_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 682
+2026-11-30 15:04:56 [INFO] บันทึกเสร็จ: baseband.cs8 (1392.0655 MB)
+2026-11-30 15:04:56 [INFO] ถอดรหัสด้วย meteor_m2-x_lrpt
+2026-11-30 15:04:56 [INFO] รัน: satdump meteor_m2-x_lrpt baseband /home/pi/meteor-rx_by-Aing/passes/2026-11-30_1453_METEOR-M2-4/baseband.cs8 /home/pi/meteor-rx_by-Aing/passes/2026-11-30_1453_METEOR-M2-4/decoded_meteor_m2-x_lrpt --samplerate 1024000 --baseband_format s8 --dc_block
+2026-11-30 15:05:01 [INFO] รอบถัดไป: METEOR-M2 3  30/11 21:50:29 → 21:59:33 สูงสุด 29.1058° (9.0716 นาที) (อีก 404.9688 นาที)
+2026-11-30 15:05:43 [INFO] ถอดรหัสสำเร็จด้วย meteor_m2-x_lrpt ได้ 19 ภาพ
+2026-11-30 15:05:44 [INFO] ลบไฟล์ IQ แล้ว (ถอดรหัสสำเร็จ)
+2026-11-30 15:05:44 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-11-30 15:05:46 [INFO] จบรอบ 2026-11-30_1453_METEOR-M2-4: สำเร็จ
+2026-11-30 15:40:16 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-11-30 15:40:16 [INFO] รอบถัดไป: METEOR-M2 3  30/11 21:50:29 → 21:59:33 สูงสุด 29.1058° (9.0709 นาที) (อีก 369.7077 นาที)
+2026-12-03 22:01:32 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-03 22:01:33 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-03 22:01:33 [INFO] ลบไฟล์ IQ เก่า 2026-11-30_0348_METEOR-M2-4/baseband.cs8
+2026-12-03 22:01:33 [INFO] ลบไฟล์ IQ เก่า 2026-11-28_0951_METEOR-M2-3/baseband.cs8
+2026-12-03 22:01:33 [INFO] ลบไฟล์ IQ เก่า 2026-11-28_0251_METEOR-M2-4/baseband.cs8
+2026-12-03 22:01:33 [INFO] ลบไฟล์ IQ เก่า 2026-11-28_1538_METEOR-M2-4/baseband.cs8
+2026-12-03 22:01:33 [INFO] รอบถัดไป: METEOR-M2 4  04/12 02:22:08 → 02:30:53 สูงสุด 25.8120° (8.7499 นาที) (อีก 260.0901 นาที)
+2026-12-04 01:01:33 [INFO] รอบถัดไป: METEOR-M2 4  04/12 02:22:08 → 02:30:53 สูงสุด 25.8120° (8.7495 นาที) (อีก 80.0899 นาที)
+2026-12-04 01:22:08 [INFO] รอบถัดไป: METEOR-M2 4  04/12 02:22:08 → 02:30:53 สูงสุด 25.8120° (8.7498 นาที) (อีก 59.4995 นาที)
+2026-12-04 01:22:09 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 01:22:09 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-12-04 02:21:38 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 569 วินาที (ไฟล์ประมาณ 1.1653 GB)
+2026-12-04 02:21:38 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-04_0222_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 569
+2026-12-04 02:21:48 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-04_0222_METEOR-M2-4/satdump.log
+2026-12-04 02:21:49 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 02:21:49 [INFO] จบรอบ 2026-12-04_0222_METEOR-M2-4: ไม่สำเร็จ
+2026-12-04 02:21:53 [INFO] รอบถัดไป: METEOR-M2 3  04/12 09:11:29 → 09:22:01 สูงสุด 65.5697° (10.5273 นาที) (อีก 409.1009 นาที)
+2026-12-04 05:21:53 [INFO] รอบถัดไป: METEOR-M2 3  04/12 09:11:29 → 09:22:01 สูงสุด 65.5697° (10.5284 นาที) (อีก 229.1006 นาที)
+2026-12-04 08:11:29 [INFO] รอบถัดไป: METEOR-M2 3  04/12 09:11:29 → 09:22:01 สูงสุด 65.5697° (10.5269 นาที) (อีก 59.4995 นาที)
+2026-12-04 08:11:30 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 08:11:30 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-12-04 09:10:59 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 676 วินาที (ไฟล์ประมาณ 1.3844 GB)
+2026-12-04 09:10:59 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-04_0911_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 676
+2026-12-04 09:11:01 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-04_0911_METEOR-M2-3/satdump.log
+2026-12-04 09:11:02 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 09:11:02 [INFO] จบรอบ 2026-12-04_0911_METEOR-M2-3: ไม่สำเร็จ
+2026-12-04 09:11:06 [INFO] รอบถัดไป: METEOR-M2 4  04/12 15:07:24 → 15:17:51 สูงสุด 60.0100° (10.4443 นาที) (อีก 355.7891 นาที)
+2026-12-04 12:11:16 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-04 12:11:20 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-04 12:11:20 [INFO] รอบถัดไป: METEOR-M2 4  04/12 15:07:24 → 15:17:51 สูงสุด 60.0118° (10.4455 นาที) (อีก 175.5549 นาที)
+2026-12-04 14:07:24 [INFO] รอบถัดไป: METEOR-M2 4  04/12 15:07:24 → 15:17:50 สูงสุด 60.0118° (10.4432 นาที) (อีก 59.4996 นาที)
+2026-12-04 14:07:25 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 14:07:25 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-12-04 15:06:54 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 671 วินาที (ไฟล์ประมาณ 1.3742 GB)
+2026-12-04 15:06:54 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-04_1507_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 671
+2026-12-04 15:06:56 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-04_1507_METEOR-M2-4/satdump.log
+2026-12-04 15:06:56 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-04 15:06:56 [INFO] จบรอบ 2026-12-04_1507_METEOR-M2-4: ไม่สำเร็จ
+2026-12-04 15:07:01 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8478 นาที) (อีก 752.2942 นาที)
+2026-12-04 18:07:01 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8468 นาที) (อีก 572.2937 นาที)
+2026-12-04 21:07:01 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8478 นาที) (อีก 392.2933 นาที)
+2026-12-04 21:16:04 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-04 21:16:04 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8484 นาที) (อีก 383.2443 นาที)
+2026-12-05 00:16:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 00:16:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 00:16:04 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 00:16:05 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 00:16:05 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 12.0789 ชม.)
+2026-12-05 00:16:05 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8484 นาที) (อีก 203.2307 นาที)
+2026-12-05 02:39:49 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:39:49 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:39:49 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:39:49 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:39:49 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 14.4746 ชม.)
+2026-12-05 02:39:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8485 นาที) (อีก 59.4908 นาที)
+2026-12-05 02:39:50 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:49:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8475 นาที) (อีก 49.4903 นาที)
+2026-12-05 02:49:49 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 02:59:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8490 นาที) (อีก 39.4900 นาที)
+2026-12-05 02:59:51 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:09:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8486 นาที) (อีก 29.4896 นาที)
+2026-12-05 03:09:51 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:19:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8475 นาที) (อีก 19.4892 นาที)
+2026-12-05 03:19:49 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:29:49 [INFO] รอบถัดไป: METEOR-M2 4  05/12 03:39:48 → 03:49:39 สูงสุด 38.5978° (9.8492 นาที) (อีก 9.4887 นาที)
+2026-12-05 03:29:50 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:39:18 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 635 วินาที (ไฟล์ประมาณ 1.3005 GB)
+2026-12-05 03:39:18 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-05_0339_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 635
+2026-12-05 03:39:21 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-05_0339_METEOR-M2-4/satdump.log
+2026-12-05 03:39:23 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:39:26 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5823 นาที) (อีก 308.8141 นาที)
+2026-12-05 03:39:33 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:39:53 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 03:39:53 [INFO] จบรอบ 2026-12-05_0339_METEOR-M2-4: ไม่สำเร็จ
+2026-12-05 06:39:27 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 06:39:27 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 06:39:27 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 06:39:27 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 06:39:27 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 18.4686 ชม.)
+2026-12-05 06:39:27 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5825 นาที) (อีก 128.7992 นาที)
+2026-12-05 07:48:45 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 07:48:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 07:48:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 07:48:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 07:48:46 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 19.6237 ชม.)
+2026-12-05 07:48:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5823 นาที) (อีก 59.4891 นาที)
+2026-12-05 07:48:46 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 07:58:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5824 นาที) (อีก 49.4886 นาที)
+2026-12-05 07:58:48 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:08:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5826 นาที) (อีก 39.4883 นาที)
+2026-12-05 08:08:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:18:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5827 นาที) (อีก 29.4878 นาที)
+2026-12-05 08:18:49 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:28:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5826 นาที) (อีก 19.4874 นาที)
+2026-12-05 08:28:46 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:38:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 08:48:45 → 08:58:20 สูงสุด 34.5863° (9.5824 นาที) (อีก 9.4869 นาที)
+2026-12-05 08:38:46 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:48:15 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 619 วินาที (ไฟล์ประมาณ 1.2677 GB)
+2026-12-05 08:48:15 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-05_0848_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 619
+2026-12-05 08:48:18 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-05_0848_METEOR-M2-3/satdump.log
+2026-12-05 08:48:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:48:23 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:18 สูงสุด 76.5613° (10.5841 นาที) (อีก 356.8342 นาที)
+2026-12-05 08:48:31 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:48:54 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 08:48:54 [INFO] จบรอบ 2026-12-05_0848_METEOR-M2-3: ไม่สำเร็จ
+2026-12-05 11:48:23 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 11:48:24 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 11:48:24 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 11:48:24 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 11:48:24 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 23.6176 ชม.)
+2026-12-05 11:48:24 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:19 สูงสุด 76.5614° (10.5857 นาที) (อีก 176.8228 นาที)
+2026-12-05 13:45:43 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 13:45:44 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 13:45:44 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 13:45:44 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 13:45:44 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 25.5732 ชม.)
+2026-12-05 13:45:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:18 สูงสุด 76.5612° (10.5846 นาที) (อีก 59.4872 นาที)
+2026-12-05 13:45:44 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 13:55:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:19 สูงสุด 76.5613° (10.5868 นาที) (อีก 49.4866 นาที)
+2026-12-05 13:55:44 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:05:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:18 สูงสุด 76.5614° (10.5856 นาที) (อีก 39.4862 นาที)
+2026-12-05 14:05:44 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:15:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:18 สูงสุด 76.5613° (10.5845 นาที) (อีก 29.4858 นาที)
+2026-12-05 14:15:44 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:25:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:19 สูงสุด 76.5613° (10.5870 นาที) (อีก 19.4854 นาที)
+2026-12-05 14:25:45 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:35:44 [INFO] รอบถัดไป: METEOR-M2 4  05/12 14:45:43 → 14:56:18 สูงสุด 76.5614° (10.5859 นาที) (อีก 9.4850 นาที)
+2026-12-05 14:35:45 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:45:13 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 680 วินาที (ไฟล์ประมาณ 1.3926 GB)
+2026-12-05 14:45:13 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-05_1445_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 680
+2026-12-05 14:45:16 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-05_1445_METEOR-M2-4/satdump.log
+2026-12-05 14:45:17 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:45:21 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0580 นาที) (อีก 407.9035 นาที)
+2026-12-05 14:45:27 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:45:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 14:45:47 [INFO] จบรอบ 2026-12-05_1445_METEOR-M2-4: ไม่สำเร็จ
+2026-12-05 17:45:21 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 17:45:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 17:45:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 17:45:22 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 17:45:22 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 29.5671 ชม.)
+2026-12-05 17:45:22 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0580 นาที) (อีก 227.8928 นาที)
+2026-12-05 20:33:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:33:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:33:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:33:46 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:33:46 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 32.3739 ชม.)
+2026-12-05 20:33:46 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0579 นาที) (อีก 59.4846 นาที)
+2026-12-05 20:33:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:43:47 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0578 นาที) (อีก 49.4842 นาที)
+2026-12-05 20:43:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 20:53:47 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0565 นาที) (อีก 39.4839 นาที)
+2026-12-05 20:53:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:03:47 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0580 นาที) (อีก 29.4835 นาที)
+2026-12-05 21:03:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:13:47 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0579 นาที) (อีก 19.4831 นาที)
+2026-12-05 21:13:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:23:47 [INFO] รอบถัดไป: METEOR-M2 3  05/12 21:33:46 → 21:43:49 สูงสุด 44.8095° (10.0566 นาที) (อีก 9.4827 นาที)
+2026-12-05 21:23:47 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:33:16 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 648 วินาที (ไฟล์ประมาณ 1.3271 GB)
+2026-12-05 21:33:16 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-05_2133_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 648
+2026-12-05 21:33:19 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-05_2133_METEOR-M2-3/satdump.log
+2026-12-05 21:33:19 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:33:24 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6217 นาที) (อีก 343.9629 นาที)
+2026-12-05 21:33:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:33:50 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-05 21:33:50 [INFO] จบรอบ 2026-12-05_2133_METEOR-M2-3: ไม่สำเร็จ
+2026-12-06 00:33:24 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 00:33:24 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 00:33:25 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 00:33:25 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 00:33:25 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 36.3678 ชม.)
+2026-12-06 00:33:25 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6231 นาที) (อีก 163.9432 นาที)
+2026-12-06 02:17:53 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:17:53 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:17:53 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:17:53 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:17:53 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 38.1090 ชม.)
+2026-12-06 02:17:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6231 นาที) (อีก 59.4709 นาที)
+2026-12-06 02:17:53 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:27:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6228 นาที) (อีก 49.4706 นาที)
+2026-12-06 02:27:53 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:37:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6246 นาที) (อีก 39.4700 นาที)
+2026-12-06 02:37:53 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:47:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6237 นาที) (อีก 29.4695 นาที)
+2026-12-06 02:47:55 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 02:57:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7400° (10.6233 นาที) (อีก 19.4692 นาที)
+2026-12-06 02:57:54 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 03:07:53 [INFO] รอบถัดไป: METEOR-M2 4  06/12 03:17:51 → 03:28:29 สูงสุด 69.7401° (10.6249 นาที) (อีก 9.4687 นาที)
+2026-12-06 03:07:54 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 03:17:21 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 682 วินาที (ไฟล์ประมาณ 1.3967 GB)
+2026-12-06 03:17:21 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-06_0317_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 682
+2026-12-06 03:17:24 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-06_0317_METEOR-M2-4/satdump.log
+2026-12-06 03:17:25 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 03:17:29 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1178 นาที) (อีก 407.4889 นาที)
+2026-12-06 03:17:36 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 03:17:56 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 03:17:56 [INFO] จบรอบ 2026-12-06_0317_METEOR-M2-4: ไม่สำเร็จ
+2026-12-06 06:17:29 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 06:17:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 06:17:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 06:17:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 06:17:30 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 42.1026 ชม.)
+2026-12-06 06:17:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1181 นาที) (อีก 227.4779 นาที)
+2026-12-06 09:05:29 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:05:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:05:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:05:30 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:05:30 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 44.9027 ชม.)
+2026-12-06 09:05:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1176 นาที) (อีก 59.4750 นาที)
+2026-12-06 09:05:30 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:15:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1173 นาที) (อีก 49.4747 นาที)
+2026-12-06 09:15:31 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:25:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1190 นาที) (อีก 39.4743 นาที)
+2026-12-06 09:25:30 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:35:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1176 นาที) (อีก 29.4739 นาที)
+2026-12-06 09:35:31 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:45:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1174 นาที) (อีก 19.4735 นาที)
+2026-12-06 09:45:31 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 09:55:30 [INFO] รอบถัดไป: METEOR-M2 3  06/12 10:05:29 → 10:14:36 สูงสุด 29.6889° (9.1191 นาที) (อีก 9.4730 นาที)
+2026-12-06 09:55:32 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 10:04:59 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 592 วินาที (ไฟล์ประมาณ 1.2124 GB)
+2026-12-06 10:04:59 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-06_1005_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 592
+2026-12-06 10:05:02 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-06_1005_METEOR-M2-3/satdump.log
+2026-12-06 10:05:03 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 10:05:07 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9434 นาที) (อีก 258.8590 นาที)
+2026-12-06 10:05:16 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 10:05:37 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 10:05:37 [INFO] จบรอบ 2026-12-06_1005_METEOR-M2-3: ไม่สำเร็จ
+2026-12-06 13:05:07 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:05:08 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:05:09 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:05:10 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:05:10 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 48.8970 ชม.)
+2026-12-06 13:05:10 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9434 นาที) (อีก 78.8110 นาที)
+2026-12-06 13:24:28 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9435 นาที) (อีก 59.4996 นาที)
+2026-12-06 13:24:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:34:28 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9434 นาที) (อีก 49.4993 นาที)
+2026-12-06 13:34:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:44:28 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9433 นาที) (อีก 39.4989 นาที)
+2026-12-06 13:44:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 13:54:28 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9437 นาที) (อีก 29.4984 นาที)
+2026-12-06 13:54:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:04:28 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9436 นาที) (อีก 19.4980 นาที)
+2026-12-06 14:04:29 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:14:28 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:14:29 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:14:29 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:14:29 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:14:29 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 50.0524 ชม.)
+2026-12-06 14:14:29 [INFO] รอบถัดไป: METEOR-M2 4  06/12 14:24:28 → 14:34:25 สูงสุด 42.1481° (9.9436 นาที) (อีก 9.4833 นาที)
+2026-12-06 14:14:30 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:23:58 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 641 วินาที (ไฟล์ประมาณ 1.3128 GB)
+2026-12-06 14:23:58 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-06_1424_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 641
+2026-12-06 14:24:01 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-06_1424_METEOR-M2-4/satdump.log
+2026-12-06 14:24:01 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:24:06 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8935° (10.5876 นาที) (อีก 405.6924 นาที)
+2026-12-06 14:24:12 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:24:32 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 14:24:32 [INFO] จบรอบ 2026-12-06_1424_METEOR-M2-4: ไม่สำเร็จ
+2026-12-06 17:24:06 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 17:24:07 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 17:24:07 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 17:24:07 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 17:24:07 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 53.2129 ชม.)
+2026-12-06 17:24:07 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8935° (10.5875 นาที) (อีก 225.6789 นาที)
+2026-12-06 20:10:19 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:10:19 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:10:19 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:10:19 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:10:19 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 55.9831 ชม.)
+2026-12-06 20:10:19 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8935° (10.5886 นาที) (อีก 59.4713 นาที)
+2026-12-06 20:10:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:20:20 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8934° (10.5873 นาที) (อีก 49.4709 นาที)
+2026-12-06 20:20:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:30:20 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8933° (10.5900 นาที) (อีก 39.4703 นาที)
+2026-12-06 20:30:22 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:40:20 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8935° (10.5888 นาที) (อีก 29.4701 นาที)
+2026-12-06 20:40:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 20:50:20 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8934° (10.5875 นาที) (อีก 19.4697 นาที)
+2026-12-06 20:50:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 21:00:20 [INFO] รอบถัดไป: METEOR-M2 3  06/12 21:10:18 → 21:20:53 สูงสุด 84.8932° (10.5902 นาที) (อีก 9.4691 นาที)
+2026-12-06 21:00:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 21:09:48 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 680 วินาที (ไฟล์ประมาณ 1.3926 GB)
+2026-12-06 21:09:48 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-06_2110_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 680
+2026-12-06 21:09:51 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-06_2110_METEOR-M2-3/satdump.log
+2026-12-06 21:09:52 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 21:09:56 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4818° (10.6091 นาที) (อีก 345.8361 นาที)
+2026-12-06 21:10:02 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 21:10:22 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-06 21:10:22 [INFO] จบรอบ 2026-12-06_2110_METEOR-M2-3: ไม่สำเร็จ
+2026-12-07 00:09:56 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 00:09:56 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 00:09:56 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 00:09:56 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 00:09:56 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 59.9767 ชม.)
+2026-12-07 00:09:56 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4818° (10.6090 นาที) (อีก 165.8234 นาที)
+2026-12-07 01:56:16 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 01:56:16 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 01:56:16 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 01:56:16 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 01:56:16 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 61.7489 ชม.)
+2026-12-07 01:56:16 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:53 สูงสุด 66.4818° (10.6107 นาที) (อีก 59.4914 นาที)
+2026-12-07 01:56:17 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:06:16 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4817° (10.6097 นาที) (อีก 49.4908 นาที)
+2026-12-07 02:06:17 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:16:16 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4817° (10.6094 นาที) (อีก 39.4904 นาที)
+2026-12-07 02:16:18 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:26:16 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:53 สูงสุด 66.4818° (10.6111 นาที) (อีก 29.4901 นาที)
+2026-12-07 02:26:18 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:36:16 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4817° (10.6098 นาที) (อีก 19.4897 นาที)
+2026-12-07 02:36:17 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:46:17 [INFO] รอบถัดไป: METEOR-M2 4  07/12 02:56:16 → 03:06:52 สูงสุด 66.4817° (10.6097 นาที) (อีก 9.4892 นาที)
+2026-12-07 02:46:18 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:55:46 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 681 วินาที (ไฟล์ประมาณ 1.3947 GB)
+2026-12-07 02:55:46 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-07_0256_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 681
+2026-12-07 02:55:49 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-07_0256_METEOR-M2-4/satdump.log
+2026-12-07 02:55:49 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 1): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:55:54 [INFO] รอบถัดไป: METEOR-M2 3  07/12 09:41:44 → 09:52:05 สูงสุด 55.3013° (10.3577 นาที) (อีก 405.3314 นาที)
+2026-12-07 02:55:59 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 2): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:56:20 [ERROR] LINE: ส่งไม่สำเร็จ (ครั้งที่ 3): <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 02:56:20 [INFO] จบรอบ 2026-12-07_0256_METEOR-M2-4: ไม่สำเร็จ
+2026-12-07 05:55:54 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 05:55:55 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 3 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 05:55:55 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก CelesTrak ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 05:55:55 [WARNING] ดาวน์โหลด TLE ของ METEOR-M2 4 จาก SatNOGS ไม่สำเร็จ: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1029)>
+2026-12-07 05:55:55 [WARNING] ใช้ TLE เดิมที่เก็บไว้สำหรับดวงที่ดาวน์โหลดไม่ได้ (ไฟล์อายุ 65.7429 ชม.)
+2026-12-07 05:55:55 [INFO] รอบถัดไป: METEOR-M2 3  07/12 09:41:44 → 09:52:05 สูงสุด 55.3013° (10.3570 นาที) (อีก 225.3158 นาที)
+2026-12-07 09:04:11 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-07 09:04:14 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-07 09:04:14 [INFO] รอบถัดไป: METEOR-M2 3  07/12 09:41:44 → 09:52:05 สูงสุด 55.2973° (10.3555 นาที) (อีก 36.9900 นาที)
+2026-12-07 09:04:15 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-07 09:04:15 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-12-07 09:41:14 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 666 วินาที (ไฟล์ประมาณ 1.3640 GB)
+2026-12-07 09:41:14 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-07_0941_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 666
+2026-12-07 09:41:24 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-07_0941_METEOR-M2-3/satdump.log
+2026-12-07 09:41:24 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-07 09:41:24 [INFO] จบรอบ 2026-12-07_0941_METEOR-M2-3: ไม่สำเร็จ
+2026-12-07 09:41:29 [INFO] รอบถัดไป: METEOR-M2 3  07/12 20:47:19 → 20:57:32 สูงสุด 51.3422° (10.2194 นาที) (อีก 665.3349 นาที)
+2026-12-07 12:41:29 [INFO] รอบถัดไป: METEOR-M2 3  07/12 20:47:19 → 20:57:32 สูงสุด 51.3422° (10.2207 นาที) (อีก 485.3345 นาที)
+2026-12-07 15:41:29 [INFO] รอบถัดไป: METEOR-M2 3  07/12 20:47:19 → 20:57:32 สูงสุด 51.3422° (10.2199 นาที) (อีก 305.3337 นาที)
+2026-12-07 18:41:29 [INFO] รอบถัดไป: METEOR-M2 3  07/12 20:47:19 → 20:57:32 สูงสุด 51.3422° (10.2215 นาที) (อีก 125.3331 นาที)
+2026-12-07 19:47:19 [INFO] รอบถัดไป: METEOR-M2 3  07/12 20:47:19 → 20:57:32 สูงสุด 51.3422° (10.2208 นาที) (อีก 59.4994 นาที)
+2026-12-07 19:47:20 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-07 19:47:20 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-12-07 20:46:49 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 658 วินาที (ไฟล์ประมาณ 1.3476 GB)
+2026-12-07 20:46:49 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-07_2047_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 658
+2026-12-07 20:46:51 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-07_2047_METEOR-M2-3/satdump.log
+2026-12-07 20:46:52 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-07 20:46:52 [INFO] จบรอบ 2026-12-07_2047_METEOR-M2-3: ไม่สำเร็จ
+2026-12-07 20:46:56 [INFO] รอบถัดไป: METEOR-M2 4  08/12 02:35:03 → 02:44:50 สูงสุด 36.6691° (9.7820 นาที) (อีก 347.6249 นาที)
+2026-12-07 23:46:57 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-07 23:47:02 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-07 23:47:02 [INFO] รอบถัดไป: METEOR-M2 4  08/12 02:35:03 → 02:44:50 สูงสุด 36.6681° (9.7823 นาที) (อีก 167.5144 นาที)
+2026-12-08 01:35:03 [INFO] รอบถัดไป: METEOR-M2 4  08/12 02:35:03 → 02:44:50 สูงสุด 36.6681° (9.7828 นาที) (อีก 59.4991 นาที)
+2026-12-08 01:35:04 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-08 01:35:04 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 4)
+2026-12-08 02:34:33 [INFO] เริ่มบันทึก METEOR-M2 4 137.9000 MHz นาน 631 วินาที (ไฟล์ประมาณ 1.2923 GB)
+2026-12-08 02:34:33 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-08_0235_METEOR-M2-4/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 631
+2026-12-08 02:34:35 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-08_0235_METEOR-M2-4/satdump.log
+2026-12-08 02:34:36 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-08 02:34:36 [INFO] จบรอบ 2026-12-08_0235_METEOR-M2-4: ไม่สำเร็จ
+2026-12-08 02:34:40 [INFO] รอบถัดไป: METEOR-M2 3  08/12 09:18:26 → 09:29:03 สูงสุด 79.5636° (10.6261 นาที) (อีก 403.2538 นาที)
+2026-12-08 05:34:40 [INFO] รอบถัดไป: METEOR-M2 3  08/12 09:18:26 → 09:29:03 สูงสุด 79.5637° (10.6273 นาที) (อีก 223.2533 นาที)
+2026-12-08 08:18:26 [INFO] รอบถัดไป: METEOR-M2 3  08/12 09:18:26 → 09:29:03 สูงสุด 79.5636° (10.6271 นาที) (อีก 59.4990 นาที)
+2026-12-08 08:18:27 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-08 08:18:27 [INFO] แจ้งรอบถัดไปเข้า LINE แล้ว (METEOR-M2 3)
+2026-12-08 09:17:56 [INFO] เริ่มบันทึก METEOR-M2 3 137.9000 MHz นาน 682 วินาที (ไฟล์ประมาณ 1.3967 GB)
+2026-12-08 09:17:56 [INFO] รัน: satdump record /home/pi/meteor-rx_by-Aing/passes/2026-12-08_0918_METEOR-M2-3/baseband --source rtlsdr --samplerate 1024000 --frequency 137900000 --gain 49.6 --baseband_format s8 --timeout 682
+2026-12-08 09:17:58 [ERROR] ไม่พบไฟล์ IQ หลังบันทึก — ดู /home/pi/meteor-rx_by-Aing/passes/2026-12-08_0918_METEOR-M2-3/satdump.log
+2026-12-08 09:17:58 [INFO] LINE: ส่งแล้ว (HTTP 200)
+2026-12-08 09:17:58 [INFO] จบรอบ 2026-12-08_0918_METEOR-M2-3: ไม่สำเร็จ
+2026-12-08 09:18:03 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3622° (9.9451 นาที) (อีก 362.5190 นาที)
+2026-12-08 12:18:04 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-08 12:18:05 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-08 12:18:05 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:01 สูงสุด 41.3635° (9.9477 นาที) (อีก 182.4724 นาที)
+2026-12-08 13:26:58 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:26:58 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:01 สูงสุด 41.3635° (9.9477 นาที) (อีก 113.5950 นาที)
+2026-12-08 13:32:00 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:32:00 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9456 นาที) (อีก 108.5593 นาที)
+2026-12-08 13:37:07 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:37:07 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:01 สูงสุด 41.3635° (9.9473 นาที) (อีก 103.4434 นาที)
+2026-12-08 13:37:08 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:37:08 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9456 นาที) (อีก 103.4224 นาที)
+2026-12-08 13:37:10 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:37:10 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9473 นาที) (อีก 103.3972 นาที)
+2026-12-08 13:37:11 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:37:11 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9456 นาที) (อีก 103.3808 นาที)
+2026-12-08 13:47:16 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:47:16 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9464 นาที) (อีก 93.2913 นาที)
+2026-12-08 13:47:18 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:47:18 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:01 สูงสุด 41.3635° (9.9476 นาที) (อีก 93.2638 นาที)
+2026-12-08 13:47:18 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:47:19 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:00 สูงสุด 41.3635° (9.9471 นาที) (อีก 93.2529 นาที)
+                                                                                                                                                                                                                                                                              2026-12-08 13:47:20 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 13:47:20 [INFO] รอบถัดไป: METEOR-M2 4  08/12 15:21:04 → 15:31:01 สูงสุด 41.3635° (9.9479 นาที) (อีก 93.2248 นาที)
+2026-12-08 15:45:01 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 15:45:01 [INFO] รอบถัดไป: METEOR-M2 3  08/12 20:24:52 → 20:33:43 สูงสุด 27.6479° (8.8503 นาที) (อีก 279.3577 นาที)
+2026-12-08 15:47:17 [INFO] เริ่มทำงาน สถานี 12.7107, 101.2118
+2026-12-08 15:47:17 [INFO] รอบถัดไป: METEOR-M2 3  08/12 20:24:52 → 20:33:43 สูงสุด 27.6479° (8.8502 นาที) (อีก 277.0962 นาที)
+2026-12-08 16:00:56 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-08 16:00:59 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-08 16:28:46 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-08 16:28:47 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-08 16:28:57 [INFO] อัปเดต TLE: METEOR-M2 3 (จาก CelesTrak)
+2026-12-08 16:28:58 [INFO] อัปเดต TLE: METEOR-M2 4 (จาก CelesTrak)
+2026-12-08 16:29:00 [INFO] LINE: ส่งแล้ว (HTTP 200)
