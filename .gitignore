@@ -1,2 +1,4 @@
 passes
 public
+site/dl
+site/dl/*.zip
